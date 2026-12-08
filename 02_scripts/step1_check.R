@@ -1,0 +1,17 @@
+.libPaths(c("D:/R/win-library/4.2", "D:/rtmp_lib", .libPaths()))
+suppressMessages(library(qs))
+
+e <- qread("01_data/processed/tcga_paad_expr.qs")
+cat("expr class:", class(e), "\n")
+cat("expr dim:", paste(dim(e), collapse = " x "), "\n")
+cat("expr row head:", paste(head(rownames(e), 3), collapse = ", "), "\n")
+cat("expr col head:", paste(head(colnames(e), 3), collapse = ", "), "\n")
+cat("expr range:", paste(round(range(e, na.rm = TRUE), 2), collapse = " to "), "\n")
+cat("col suffix table:\n")
+print(table(substr(colnames(e), 14, 15)))
+
+clin <- qread("01_data/processed/tcga_paad_clin.qs")
+cat("\nclin class:", class(clin), "\n")
+cat("clin dim:", paste(dim(clin), collapse = " x "), "\n")
+cat("clin cols:", paste(colnames(clin), collapse = " | "), "\n")
+print(utils::head(as.data.frame(clin), 3))
