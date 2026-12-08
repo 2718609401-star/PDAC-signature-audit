@@ -1,0 +1,23 @@
+# Expression matrices are downloaded by the user; only the directory is tracked
+01_data/processed/*
+!01_data/processed/.gitkeep
+
+# R / Python runtime artefacts
+*.RData
+*.RDataTmp
+*.Rhistory
+*.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Intermediate tables that are not part of the released set
+04_tables/*_tmp*
+04_tables/*_scratch*
