@@ -1,0 +1,130 @@
+﻿pmid,n_pairs,real,log,formula
+42724844,4,1,1,The risk score was calculated as follows: risk score = (0.2868 × KIF20A expression) + (0.1281 × ASPM expression) + (0.0718 × XDH expression) + (0.0567 × IL1A expression).
+42286393,0,0,0,
+42169933,7,1,0,The risk score was calculated as follows: risk score = 0.0153 × (MSLN expression) + 0.0035 × (RAB27B expression) + 0.1352 × (MYEOV expression) + 0.0832 × (ECT2 expression) − 0.0118 × (KATNAL2 expression) − 0.2222 × (SAT2 expression) − 0.3456 × (SLC26A11 expression).
+42164145,3,1,1,"Based on the coefficients derived from this analysis, a risk score was calculated for each patient as follows: Risk Score = (0.348 × Expression of CDK1) + (0.097 × Expression of AHNAK) + (0.119 × Expression of IL1RN)."
+41816588,7,1,0,The formula was expressed as follows: risk score = (−0.6693 * MTURN expression) + (−0.6345 * TLE2 expression) + (0.3274 * CAV2 expression) + (0.2580 * IL1R2 expression) + (−0.7065 * ATP1A3 expression) + (0.4463 * CLDN1 expression) + (0.3567 * FOXM1 expression).
+41815155,7,1,1,The formula for calculating the risk score was as follows: riskScore = 0.35418 × CXCL11 + 0.48872 × CASC8 + 0.18693 × TNNT1 + 0.72090 × DUSP26 − 0.48344 × REEP2 − 0.67860 × SLC16A11 − 0.25736 × CHGA.
+41583513,0,0,1,
+41572218,6,1,1,The risk score was calculated as: Risk score = 0.486 × KLF3 + 0.004 × EZR − 0.571 × SMDT1 + 0.179 × JPT1 + 0.124 × ISG15 + 0.343 × MT1X.
+41421974,11,1,1,"For each patient, the RiskScore was derived using the formula: RiskScore = (-0.0185 × TEKT2 expression) + (-0.0933 × GALNT16 expression) + (-0.0057 × NACAD expression) + (0.1175 × HMGA2 expression) + (-0.0169 × RIC3 expression) + (-0.01711 × ARNT2 expression) + (-0.0881 × SLC16A11 expression) + (-0.0704 × CA8 expression) + (0.1064 × TMEM139 expression) + (-0.0518 × NT5M expression) + (-0.0069 × ZN"
+41235257,6,1,0,"Based on these coefficients, we formulated a prognostic scoring model as follows: Risk Score = (COL7A1 * 0.126) + (ITGA6 * 0.182) - (ITGA7 * 0.271) + (ITGB5 * 0.346) + (ITGB7 * 0.344) + (NTN4 * 0.222)."
+41234856,6,1,0,Risk score = (−0.040488881 × ZEB2AS1 expression) + (−0.234536765 × LINC02613 expression) + (−0.567345443 × LINC01091 expression) + (−0.047316955 × AC099792.1 expression) + (0.061493333 × AC005304.3 expression) + (0.085203143 × LINC00705 expression).
+41132793,5,1,0,"We set the λ value to be 0.0675911321389309, and finally obtained a model formula constructed by 10 genes as follows: RiskScore = 2.94730303909491e-05*CTRC+0.0038277720604039*TRIP13+0.00767681073907178*PSMB8-0.00156609272886264*IRF4+5.34857478531571e-05*GNE+0.00651372422293902*BICC1+0.00119961881628371*COL17A1-0.00169964562145739*FERMT3-0.00549988980019879*KCNJ2-0.000188824126427788*MAFB."
+41080575,4,1,0,The DCRS was calculated using the formula: Risk score = CD81 × -0.806289828 + KCTD14 × 0.739669347 + GBP1 × 0.415429681 + MYEOV × 0.17556951.
+41008826,5,1,1,"To develop a prognostic risk score, the mRNA expression of each gene was multiplied by its corresponding multivariate Cox coefficient and summed to generate an individual risk score: Risk score = (0.085 × IFI27 expression) + (0.631 × KIF20A expression) + (0.211 × KLK10 expression) + (0.305 × SPINK7 expression) + (0.114 × TOP2A expression)."
+40665213,3,1,0,The predictive model is encapsulated in the following formula: Riskscore = (-0.4629 * NCAM1) - (0.1211 * SESN1) + (0.1518 * MAFF).
+40646423,7,1,0,The risk score for the prognostic model was calculated using the following formula: Risk Score = (0.6909531 × SLC7A7) + (0.5335105 × PYGL) + (0.3597579 × DDIT4) + (0.2648033 × HS3ST1) + (– 0.6619 × CYP27A1) + (– 0.6435226 × ANKZF1) + (– 0.1975346 × COL5A1).
+40473764,3,1,1,Risk score for each sample was calculated as follows: Risk Score = 0.7047583×TLE4 exp + 0.4238049×TNFAIP2 exp + 0.4774622×ARGLU1 exp .
+40399795,4,1,0,The predictive model is encapsulated in the following formula: Riskscore = (0.00199 * NQO1) - (0.09731 * STAT4) + (0.15009 * KCNK1) + (0.05063 * MCU).
+40299524,2,1,0,"Based on each independent prognostic lncRNA, we calculated the risk score as follows: Risk score = ( AC025048.4 × (−2.11091886092321)) + ( AC074099.1 × 0.894289468992622) + (AC092171.5 × (−0.864410736119382)) + (LINC00519 × 0.824896350145744) + (LINC02004 × 1.24561874202034) + ( AC053503.1 × (−1.07460871624716))."
+39872533,3,1,0,The model-assigned coefficients for each NK cell-related lncRNA allowed us to derive the risk score formula: risk score = 0.456120265000581 * LINC00519 expression - 1.12039497572332 * PAN3-AS1 expression + 0.479223014745653 * LINC02004.
+39554559,4,1,0,The risk score was calculated as follows: risk score = CXCR4 expression × (0.1621) + AADAC expression × (0.1237) + SLC2A3 expression × 0.1306 + CMTM3 expression × 0.2336 + RGS2 expression × 0.2292 + CD59 expression × 0.1995 + ZEB2 expression × (−0.4868).
+39431298,3,1,0,Prognostic model formulas were developed for all cancer samples in the training set: RiskScore = PLAU*0.23118476032699 + SLC2A1*0.0299816024619313 + CA9*0.0565720151088764 ( Figure 3A -B).
+39332020,7,1,0,The resulting final seven-gene signature formula is represented as follows: RiskScore = -0.129 * CD36 - 0.202 * PHOSPHO1 - 0.211 * PLD4 + 0.58 * TLR1 + 0.183 * SERPINB5 - 0.36 * BCL11A - 0.272 * RNF166 ( Figure 3F ).
+39262474,0,0,1,
+39253230,0,0,0,
+39100466,0,0,0,
+38828350,0,0,1,
+38535087,6,1,0,Validation of TEX-Related Gene Signature in PACA The risk score was calculated using the following formula: riskscore = −0.2248802 × SPOCK2 + 0.3692181 × MT1X + 0.3364109 × LIPH + 0.2723827 × RARRES3 + 0.2901199 × EMP1 − 0.2231695 × MEG3.
+38395786,0,0,0,
+38262107,0,0,1,
+38173505,7,1,0,SMLs (Risk score) = (0.389010994 × AC068580.2 ) + (1.44362348 × LINC02528) + (−0.843984595 × PTPRN2-AS1) + (−0.879837045 × MEG9) + (−1.230147692 × AC007292.2 ) + (0.964906878 × LINC00519) + (−0.510010117 × CH17-340M24.3).
+38106991,13,1,1,"3.2 ER stress-associated risk signature was established, and the low-risk score PC patients owned longer OS time The ER stress-associated risk signature was established using the above 12 markers, and the risk score equation was: riskscore = 0.813468268 × [(0.496637586 × SERP1 ) + (0.589598808 × BCL2L1 ) + (0.406009527 × RNF139 ) + (−0.521549002 × TSPYL2 ) + (−0.027972152 × ERO1A ) + (0.323475966 "
+38048216,0,0,1,
+37653101,9,1,0,0.001 Prognostic performance of the ERS-related signature in the training set and validation sets The risk score was calculated as follows: Risk score = 0.240632 × TGFB1 expression + 0.390215 × JSRP1 expression + 0.311506 × HMOX1 expression + 0.645877 × GAPDH expression + 0.406487 × CHRNE expression + 0.231012 × CAV1 expression − 0.41471 × CD74 expression − 0.20355 × ERN2 expression.
+37605192,0,0,1,
+37435207,0,0,0,
+37397364,0,0,0,
+37386391,0,0,0,
+37371833,4,1,0,"Risk score of each patient can be calculated by the expression of the four genes and the corresponding regression coefficient, and the formula was as follows: Risk score = EXP KRT7 × 0.235 + EXP KRT19 × 0.004 + EXP CXCL5 × 0.033 + EXP IGF2BP3 × 0.101."
+37370756,0,0,0,
+37359528,0,0,1,
+37251940,5,1,1,The risk score formula was as follows: risk score = (0.3731 * EGFR expression) + (0.2364 * ERAP2 expression) + (0.1588 * MSLN expression) + (0.1254 * NCEH1 expression) + (0.2233 * ALDH3B1 expression).
+37238181,12,1,0,The following formula was employed to calculate the risk score: risk score = (0.61460602245472 × SNHG8) + (0.264591919818808 × U62317.1 ) + (−0.678414290153153 × MEG9) + (−0.816129541817646 × PTOV1-AS2) + (0.136027243890333 × LINC02086) + (0.71803727545072 × AC090617.5 ) + (0.229551930361753 × UCA1) + (0.314474780097137 × AC136475.3 ) + (−1.16089458841795 × RPARP-AS1) + (0.638671859460585 × AC2450
+37138854,5,1,1,"The formula as followed: RiskScore = + 0.134*ANLN-0.086*SCAMP5+0.048*FAM83A-0.111*ATP2A3+0.322*CEP55 + 0.11*GJB4+0.1*COL17A1 Single-cell division TISCH2 ( http://tisch.comp-genomics.org/home/ ) analyzed the expression distribution of seven genes in multiple single-cell data of pancreatic cancer, and the results showed that the expression of COL17A1 and FAM83A genes in malignant cells was significa"
+37138146,0,0,0,
+37035749,3,1,0,"Finally, four genes were identified after stepwise multivariate regression analysis on the 9 candidate genes and were used to construct a prognosis model ( Figure 7D ), RiskScore = +0.306*MET+0.299*EMP1-0.225*NGFR+0.182*MYEOV."
+36915817,0,0,1,
+36820187,8,1,0,Table 1 ID coef HR HR.95L HR.95H p-values PIK3CA 0.2378 1.2685 1.0649 1.5110 0.008 IDO1 0.0228 1.0231 1.0057 1.0408 0.009 ARG2 −0.2205 0.8021 0.6357 1.0121 0.063 PTGS2 0.0137 1.0138 1.0031 1.0247 0.012 PLCG1 −0.1870 0.8295 0.7420 0.9272 0.001 Risk score = 0.2378 * PIK3CA expression +0.0228* IDO1 expression + (−0.2205) * ARG2 expression +0.0137 * PTGS2 + (−0.1870) * PLCG1 expression.
+36817451,0,0,1,
+36743929,3,1,0,Below is the equation of the prognostic model: risk score = (1.69076150270978 * GSK3B expression) + (0.755709134258276 * IL18 expression) + (0.453448880701734 * VEGFA expression).
+36741321,10,1,0,"Next, we built an aging-related risk signature of pancreatic cancer patients, and the risk score formula was as follows: risk score = 0.01893*GSK3B + 0.01203 * SERPINE1 + 0.21210 *PLAU +0.00538* TOP2A-0.21165 *GDF11 + 0.29423 * EPS8 + 0.04018 * BUB1B + 0.16445 * FEN1-0.16805* HIC1 + 0.01571 * NOG-0.03386 * EPOR-0.09390 * TRPV1 + 0.01691* HOXC4-0.08234* GH1."
+36727081,0,0,1,
+36636081,3,1,1,Risk score = (OIP5-AS1 ×1.997669) + (NKILA ×0.550143) − (SNHG16 ×1.66744) + (HSA-Mir-9-2 ×0.803013) + (HSA-Mir-3651 ×0.728344).
+36523322,0,0,0,
+36401386,7,1,1,Risk score=(CENPA*0.03992)+ (INCENP*0.04016) + (KIF23*0.10093) + (NUSAP1*0.01307)- (RBM14*0.4748) + (SMAD3*0.07337)+ (SMC4*0.13318).
+36359832,5,1,0,The five CRLs were weighted by their correlation coefficients with the formula: risk score = (−0.6849 × AC005332.6 expression level) + (0.2587 × LINC02041 expression level) + (−0.4467 × AC090114.2 expression level) + (0.3234 × LINC00857 expression level) + (−0.6357 × AL117382.1 expression level).
+36355508,2,1,0,All sample risk scores were calculated according to the following formula: risk score = (−0.8319) × Exp ( GHR ) + (−0.6345) × Exp ( C14orf132 ) + 0.4349 × Exp ( BCAT1 ) + 0.5420 × Exp ( SEMA3C ).
+36353555,0,0,1,
+36275722,4,1,0,The calculation formula of risk score was as follows: NCPTS = POLR3GL * (-0.404) + COL17A1 * (0.092) + DDIT4 * (0.007) + PDE4C * (0.057) + CLDN1 * 0.075 + HMGA2 * 0.056 + CENPF * 0.198 +EPS8 * 0.219.
+36248974,0,0,0,
+36212154,0,0,0,
+36199146,4,1,1,D Cross-validation for tuning the parameter selection in the LASSO regression We constructed a prognostic index for all cancer samples calculated by the formula: Risk score = expression level of IL18 × 0.002067 + expression level of GSDMC × 0.034755 + expression level of NLRP2 × 0.028693 + expression level of PLCG1 × (− 0.00285) + expression level of NLRP1 × (− 0.05665) + expression level of CASP4
+36196256,0,0,0,
+36147488,0,0,0,
+36118868,0,0,0,
+36118860,5,1,1,The formula of the risk score was: risk score = (GSDMC*0.2302) -(ELANE*0.4664)+ (IL18*0.3341)—(NLRP1*0.4324)+ (NLRP2*0.1297).
+36081904,0,0,0,
+36051690,0,0,0,
+36035166,5,1,1,The prognostic model was calculated as follows: risk score = EPS8*0.21942004 + CASC8*0.30361292 + TATDN1*0.16143689 + NT5E*0.14433129 + LDHA*0.03993997.
+35974300,0,0,1,
+35953822,0,0,1,
+35935823,11,1,0,Characteristics N of case 162 Risk group p Value Low risk (N = 81) High risk (N = 81) Age (years) ≤60 54 23 31 0.2432 &gt;60 108 58 50 Gender Male 89 45 44 0.1054 Female 100 63 37 Pathologic M M0 74 33 41 0.9990 M1 3 1 2 Pathologic N N0 44 25 19 0.2883 N1 114 53 61 Pathologic T T1 8 4 4 0.0289 T2 19 15 4 T3 131 59 72 T4 3 2 1 Pathologic stage Stage I 20 14 6 0.1247 Stage II 134 62 72 Stage III 4 3
+35789607,0,0,1,
+35785176,8,1,0,The risk score was computed as follows: risk score = (0.6617*CASP4-exp.) + (0.2903*GSDMC-exp.) + (0.2719*IL18-exp.) + (0.3557*NLRP1-exp.) + (0.0659*NLRP2-exp.) + (-0.5057*PLCG1 exp.) + (-0.2744*TIRAP-exp.) + (-0.3883*TNF exp.).
+35783277,4,1,0,The risk score was obtained calculated by the equation: risk score = (CAPN2 × 0.1549) + (CHMP4C × 0.2546) + (PLA2G4C × −0.1449) + (STAT4 × −0.0136).
+35756487,0,0,1,
+35755810,0,0,1,
+35635957,0,0,1,
+35633405,0,0,0,
+35488119,0,0,1,
+35419022,0,0,1,
+35342420,4,1,1,The risk score of a sample was evaluated using the following equation: Risk score = 0.248 × Exp S100A6 + 0.355 × Exp S100A10 + 0.404 × Exp S100A16 + 0.240 × Exp SDC1 .
+35342302,5,1,1,"Risk score = (0.111* CHMP2B exp.) + (0.323* CHMP4C exp.) + (0.464* CASP4 exp.) + (0.209* IL18 exp.) + (−0.639* CHMP4A exp.) The 151 patients were divided into low-risk and high-risk groups based on median risk score, and we found that risk score was increased with higher patient risk levels ( Figure 2D )."
+35330477,0,0,0,
+35116427,7,1,0,Risk score = 0.251 × AP000695.2 - 0.334 × AC026355.2 + 0.085 × LINC01843 + 0.123 × ITGB1-DT - 0.476 × LINC01150 - 0.583 × AL590226.1 + 0.524 × AC091185.1 ( Table 1 ).
+35087823,4,1,0,"Then, the risk score was calculated with the expression level of each gene multiplied by the relative coefficient in the LASSO regression as follows: risk score = (−0.233 × RIC3 mRNA level) + (−0.079 × SEZ6L mRNA level) + (0.238 × MBOAT2 mRNA level) + (0.211 × OAS mRNA level)."
+35047599,0,0,0,
+35035831,3,1,0,Risk score = (CDKN2A × 0.672) + (BRCA1 × −0.142)+(UBL3 × −0.185).
+35033072,0,0,0,
+35002712,7,1,0,The risk score of each patient was calculated as follows: risk score = expression level of ITGA5*0.059 + expression level of TREM1*0.109 + expression level of EREG*0.132 + expression level of MIF*0.216 + expression level of ADM*0.204 + expression level of DCBLD2*0.129-expression level of BTG2*0.098 ( Supplementary Figure S1C ).
+34976806,3,1,1,The risk score based on the final 3-gene prognostic model was calculated as follows: Risk score = 0.1627483 * LY6D + 0.2210480 * BCAT1 + 0.2005339 * ITGB6 .
+34956177,0,0,1,
+34930261,0,0,0,
+34912722,0,0,0,
+34887861,0,0,1,
+34854360,7,1,0,Risk score = 0.057 × expression of CASC8 + 0.030 × expression of AC015660.1 + 0.021 × SH3PXD2A-AS1 – 0.161 × AC087501.4 + 0.006× LINC01133-0.235 × expression of AC009974.1 –0.317 × expression of AC090114.2–0.300 × TRAF3IP2-AS1 + 0.221 × AC083841.1 –0.328× PAN3-AS1- 0.162× AC022098.1 .
+34671679,0,0,0,
+34660806,0,0,1,
+34631790,0,0,0,
+34511988,0,0,1,
+34490033,5,1,0,(2021) constructed and validated a novel prognostic signature for patients with PAAD based on the expression of N6-methyladenosine (m6A) regulator genes (Risk score=0.233 * KIAA1429 −0.087 * METTL3 −0.132 * METTL14 −0.035 * YTHDF1 −0.0286 * ALKBH5).
+34474642,0,0,1,
+34447748,18,1,0,"Finally, we developed an 18-gene risk model, providing a basis for determining risk levels of patients as follows: Risk score = NEU2 × 0.390 + GMPS × 0.350 + PRIM2 × 0.144 + PNP T1 × 0.154 + LDHA × 0.0004 + INPP4B × 0.011 + DPYD × 0.187 + PYGL × 0.363 + CA12 × 0.098 + DHRS9 × 0.080 + SULT1E1 × 0.158 - ENPP2 × 0.039 - PDE1C × 0.297 - TPH1 × 0.042 - CHST12 × 0.145 - POLR3GL × 0.421 - DNMT3A × 0.456 "
+34394706,0,0,0,
+34367961,0,0,0,
+34335699,0,0,1,
+34249078,0,0,0,
+34178637,0,0,0,
+34143198,5,1,0,The prognostic risk score for each patient was calculated as follows: Risk score = (expression level of ERAP2 × 0.158) + (expression level of CXCL9 × 0.357) + (expression level of AREG × 0.195) + (expression level of DKK1 × 0.172) + (expression level of IL20RB × 0.231).
+34090418,8,1,1,Table 2 Clinical information of GSE57495 dataset Character Total (N = 63) High risk (N = 31) Low risk (N = 32) Number % Number % Number % Risk score Median 1.202208 1.202208 1.173695 Range 0.213675–3.129482 1.230773–3.129482 0.213675–1.202208 OS Median 21.1 21.1 21.7 Range 2.9–79.8 3.8–49.5 2.9–79.8 Status Alive 21 33.33 7 22.58 14 43.75 Dead 42 66.67 24 77.42 18 56.25 AJCC_stage I 13 20.63 4 12.9
+34086679,0,0,1,
+33996821,0,0,0,
+33789615,7,1,1,A seven-gene signature was constructed: Risk score = (0.1254 × ERRFI1) - (0.1365 × IL6R) - (0.4400 × PPP1R10) - (0.3397 × PTOV1-AS2) + (0.1544 × SCEL) - (0.4412 × SSX2IP) – (0.2231 × TXNL4A).
+33747931,9,1,0,The formula for the risk score of every PAAD patient was constructed: risk score = (expression value of KIF23 * 0.394) − (expression value of BIN1 * 0.098) + (expression value of LAPTM4A * 0.005) + (expression value of ERAP2 * 0.051) − (expression value of ATP8B2 * 0.082) − (expression value of FAM118A * 0.081) + (expression value of RGS16 * 0.014) − (expression value of ELOM1 * 0.112) + (expressi
+33731794,13,1,1,We then established the following equation: Risk score = − 0.2750 × CCDC148 − 0.1514 × SH3RF2 − 0.1332 × CACNA1D − 0.1250 × POLD3-0.0932 × PARP1 − 0.0244 × AP2 − 0.0105 × C4orf19 + 0.0238 × ANO1 + 0.0387 × VGLL1 + 0.11 × SCEL + 0.1158 × INPP4B + 0.1943 × NET1 + 0.2316 × INSIG2 + 0.3211 × BVES (Table 1 ).
+33384999,0,0,0,
+33226369,12,1,1,gene Overall Survival Disease Free Survival HR Log-rank p HR Log-rank p PKM 1.7 0.0097 1.6 0.046 MET 2.2 0.00023 2.2 0.00044 HK2 1.5 0.053 1.5 0.084 LDHA 2.2 0.0002 2.1 0.00064 ENO3 0.65 0.045 0.64 0.042 LDLR 1.7 0.012 1.4 0.15 CD36 0.56 0.0053 0.64 0.046 FAS 1.7 0.013 1.2 0.48 SDC1 1.6 0.018 1.8 0.011 SDC4 1.7 0.015 1.8 0.0083 ITPR3 1.3 0.21 1.6 0.042 ITGB1 1.6 0.029 1.8 0.013 Risk score = ( 1.01
+33046974,0,0,1,
+32943033,0,0,1,
+32925750,0,0,1,
+32895958,8,1,1,The panel risk scores were calculated as follows: Panel risk score = (−0.007671*AR) + (−0.01987*cABL) + (0.01365*cJUN) + (0.1063*HDAC1) + (−0.03709*IRF1) + (−0.02022*PAK2) + (−0.06627*PKC-beta) + (−0.05804*RelA) + (−0.01021*STAT1) + (0.06585*SUMO1).
+32596278,6,1,0,Variables Events Total ( n = 142) MST (days) HR (95% CI) P value Age (years) 0.344 ≤60 22 45 593 1 &gt;60 56 97 568 1.270 (0.774-2.086) Gender 0.441 Female 40 67 532 1 Male 38 75 614 0.838 (0.536-1.312) Alcohol history a 0.742 No 27 49 532 1 Yes 43 81 598 1.084 (0.670-1.756) Tumor stage b 0.660 I 5 13 598 1 II 70 122 568 1.292 (0.519-3.221) III + IV 3 6 545 1.086 (0.252-4.667) Histologic grade c 0
+32181755,0,0,1,
+32081836,0,0,1,
+35117426,2,1,0,"A mathematical formula was computed as Risk score =−0.4768× MIR600HG expression −0.4021× TSPOAP1-AS1 expression, to predict the risk score of each patient based on multiple Cox regression analysis."
+31612115,0,0,1,
+31031865,12,1,1,The equation for the risk score of the 12-lncRNA signature was shown as: risk score = 0.108*LINC00941 + 0.028*ABHD11-AS1+0.198*CASC8+ 0.149 *CYTOR + 0.332*MIR4435-2HG + 0.009* UCA1 - 0.353*CTC-429P9.3 - 0.534*CTD- 2186M15.3 - 0.197*RP5-890 O3.9 - 0.453* AP000254.8 - 0.26*RP5-1085F17.3 - 0.335* LINC01089.
+30710069,0,0,0,
+28979141,0,0,0,
