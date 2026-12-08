@@ -1,0 +1,11 @@
+.libPaths(c("D:/R/win-library/4.2", "D:/rtmp_lib", .libPaths()))
+con <- gzfile("01_data/raw/tcga/TCGA.PAAD.sampleMap_HiSeqV2.gz", "r")
+hdr <- readLines(con, n = 1)
+close(con)
+cols <- strsplit(hdr, "\t")[[1]]
+cat("n cols:", length(cols), "\n")
+cat("head:", paste(head(cols, 5), collapse = ", "), "\n")
+cat("suffix table:\n")
+print(table(substr(cols, 14, 15)))
+cat("normal samples:\n")
+print(head(grep("-11$", cols, value = TRUE), 10))
