@@ -1,32 +1,50 @@
 # Audit of prognostic gene-expression signatures in pancreatic ductal adenocarcinoma
 
-Code and derived tables for a systematic audit of 125 published multigene prognostic
-signatures in PDAC. For each signature we extracted the published gene coefficients,
-recomputed discrimination in cohorts that did not contribute to its development, compared
-it with expression-matched random gene sets, and asked whether it adds prognostic
-information beyond routine clinical variables.
+Code and derived tables for a systematic audit of **161 evaluable multigene prognostic
+signatures** in PDAC, drawn from 392 eligible reports (214 with extractable gene
+coefficients). For each signature we extracted the published coefficients, recomputed
+discrimination in cohorts that did not contribute to its development, compared it with
+expression-matched random gene sets, and assessed clinical increment against stage-based
+baselines.
 
 **This repository contains no patient data.** All expression and clinical data are public
 and must be downloaded by the user (see *Data sources*).
 
 ---
 
+## Headline numbers (primary analysis)
+
+| Quantity | Value |
+|---|---|
+| Eligible reports / with coefficients / main analysis | 392 / 214 / **161** |
+| Median C-index in independent cohorts | **0.5500** (95% CI 0.5405–0.5560) |
+| Interquartile range | 0.527–0.574 |
+| Reaching 0.55 / 0.60 | 81/161 (50.3%) / 7/161 (4.35%) |
+| Reproducibility level 3 / borderline / level 2 | 36 / 1 / 124 |
+| Random-gene null (159 evaluable) | observed 0.550 vs null 0.531; gain 0.019; 21/159 adjusted significant |
+| Clinical increment (152 signatures, 438 pairs, 3 non-overlapping cohorts) | fixed +0.0472 (95% CI 0.0370–0.0518); re-estimated +0.0543; reverse +0.0143 |
+| PROBAST (provisional, combined) | 35 high / 126 unclear / 0 low |
+
+An older analysis of 125 signatures (median 0.547) is superseded; earlier scripts and
+tables are retained for provenance but **do not reproduce the submitted results**.
+
+---
+
 ## Data sources
 
-| Cohort | Source | Accession |
-|---|---|---|
-| TCGA-PAAD | GDC Data Portal | https://portal.gdc.cancer.gov |
-| E-MTAB-6134 | ArrayExpress / BioStudies | E-MTAB-6134 |
-| GSE183795 | NCBI GEO | GSE183795 |
-| GSE62452 | NCBI GEO | GSE62452 |
-| GSE57495 | NCBI GEO | GSE57495 |
-| GSE85916 | NCBI GEO | GSE85916 |
-| GSE28735 | NCBI GEO | GSE28735 — **excluded**; its first 90 samples overlap GSE62452 |
+| Cohort | Source | Accession | Use |
+|---|---|---|---|
+| TCGA-PAAD | GDC Data Portal | https://portal.gdc.cancer.gov | comparator / development for most |
+| E-MTAB-6134 | ArrayExpress / BioStudies | E-MTAB-6134 | independent |
+| GSE62452 | NCBI GEO | GSE62452 | independent |
+| GSE57495 | NCBI GEO | GSE57495 | independent |
+| GSE85916 | NCBI GEO | GSE85916 | independent |
+| GSE183795 | NCBI GEO | GSE183795 | excluded (overlaps GSE62452; r = 0.86) |
+| GSE28735 | NCBI GEO | GSE28735 | excluded (first 90 samples overlap GSE62452) |
 
-Processed matrices are expected in `01_data/processed/` with the filenames referenced in
-`02_scripts/reanalysis_null_sig_par.R`: `tcga_paad_expr.qs`, `emtab6134_symbol.rds`,
-`gse183795_symbol.rds`, `gse62452_expr.qs`, `gse57495_expr.qs`, `gse85916_symbol.rds`.
-They are not distributed here because of size; all derive from the accessions above.
+GSE28735 and GSE183795 were excluded after checking GEO records; the primary analysis
+uses five cohorts and the clinical increment uses the three with pathological stage.
+Processed matrices belong in `01_data/processed/` (not distributed because of size).
 
 ---
 
@@ -35,76 +53,56 @@ They are not distributed here because of size; all derive from the accessions ab
 ```
 01_data/processed/   place downloaded matrices here (empty in this repository)
 02_scripts/          analysis scripts, R 4.2.2 and Python 3.11
-03_figures/          Figures 1-6
+03_figures/          figures
 04_tables/           derived tables: SR_* (study level), PROBAST_*, Supplementary_*
 ```
 
-Scripts are numbered in execution order. Earlier numbers exist as multiple versions
-(`_v31`, `_v40`, ...); all are retained so that the sequence of decisions is visible.
+Scripts are numbered in execution order. Earlier versions (`_v31`, `_v40`, ...) are
+retained so that the sequence of decisions is visible. Files with a `_161` suffix are
+the current analysis set; files without it are legacy.
 
 ---
 
-## Analysis pipeline
-
-| Step | Script | Output |
-|---|---|---|
-| 1. Extract gene–coefficient pairs from full texts | `s06_extract_pairs_v40.py` | `SR_pairs_for_R_v43.csv` |
-| 2. Model-level master table | `s10_model_master.py`, `s10b_cohort_role.py` | `SR_model_master.csv` |
-| 3. Cancer-type audit (12 non-PDAC records removed) | `s14_cancer_type_audit.py` | Supplementary Table S2 |
-| 4. Remove development-cohort contamination | `s15_decontam.py` | `SR_main_decontam.csv` |
-| 5. Reproducibility grading, levels 1–4 | `s31_L3_prescreen.py`, `s33_L3_classify.py`, `s37_human_verdict.py` | `SR_main_layered_v2.csv` |
-| 6. Harmonise clinical variables | `s21_clin_harmonize.R` | `SR_clin_harmonized.csv` |
-| 7. Cross-cohort C-index, paired comparison, null plot | `s17_fig23.R` | Figures 2–4 |
-| 8. Random-signature null distribution | `reanalysis_null_sig_par.R` | `SR_random_null_sig_B2000.csv` |
-| 9. Clinical increment, 423 pairs | `s43_W5_sweep.R` | `SR_W5_sweep111.csv` |
-| 10. Optimism correction | `s61_W5_optimism.R` | `SR_W5_optimism_20261207.csv` |
-| 11. Cohort with grade but no stage | `s64_W5_EMTAB_grade.R` | `SR_W5_EMTAB_grade.csv` |
-| 12. PROBAST, 20 items × 125 models | `s44_probast_worksheet.py`, `s60_probast_master.py` | `PROBAST_master_20261207.csv` |
-| 13. Figures | `s50_fig1_flow.py`, `s20_fig5.R`, `s62_fig6_v2.R`, `s54_probast_fig7_8.R` | `03_figures/` |
-| 14. Supplementary tables | `s55_build_suppl_tables.R`, `s65_make_S8_docx.py` | `04_tables/Supplementary_*` |
-
----
-
-## Reproducing the headline numbers
+## Reproducing the submitted numbers
 
 ```bash
 # 1. Place processed matrices in 01_data/processed/ (see Data sources)
 
-# 2. Null distribution: 2,000 draws, 12 workers (~11 min on 24 cores)
-NULL_B=2000 NW=12 SKIP_SENS=TRUE Rscript 02_scripts/reanalysis_null_sig_par.R
+# 2. Model-level inputs for the 161 signatures
+#    SR_pairs_for_R_v161.csv (954 gene-coefficient pairs),
+#    SR_whitelist_161.csv, SR_main_layered_v2_161.csv
 
-# 3. Clinical increment across four cohorts
-Rscript 02_scripts/s43_W5_sweep.R
+# 3. Descriptive statistics / C-index summaries (Python)
+python 02_scripts/s103_stats_161.py
 
-# 4. Optimism correction, 300 bootstrap resamples
-OPT_B=300 Rscript 02_scripts/s61_W5_optimism.R
+# 4. Random-gene null distribution: 2,000 draws, 10 workers (~12 min)
+NULL_B=2000 NW=10 SKIP_SENS=TRUE Rscript 02_scripts/reanalysis_null_sig_par_161.R
 
-# 5. Figures
-Rscript 02_scripts/s17_fig23.R
-Rscript 02_scripts/s62_fig6_v2.R
+# 5. Clinical increment, three non-overlapping cohorts with stage
+Rscript 02_scripts/s104_W5_unified_161_nooverlap.R
+
+# 6. Figure 9 (rank correlations across five cohorts)
+python 02_scripts/s102_fig9_161.py
+
+# 7. Figure 6 (clinical increment)
+python 02_scripts/s105_fig6_nooverlap.py
 ```
 
-Expected values:
-
-| Quantity | Value |
-|---|---|
-| Signatures in main analysis | 125 of 166 with extractable coefficients |
-| Median C-index in independent cohorts | 0.547 (95% CI 0.541–0.554) |
-| Median gain over expression-matched null | +0.017; 24/125 significant after BH (q < 0.05) |
-| Median ΔC over stage + grade + age | 0.0417 across 423 pairs; 0.0308 after optimism correction (313 pairs) |
+Three signatures with source-text evidence of development-cohort reuse were handled by
+removing the affected cohorts (PMID 34095229, 26247463, 43112334); all remained
+evaluable and none crossed a reporting threshold, so the headline numbers were unchanged.
 
 ---
 
 ## Environment
 
-- R 4.2.2: `survival`, `qs`, `ggplot2`, `parallel`, `patchwork`
-- Python 3.11: `pandas`, `python-docx`, `matplotlib`
+- R 4.2.2: `survival`, `qs`, `parallel`
+- Python 3.11+: `numpy`, `matplotlib`
 
-Seeds are set explicitly in each script. The parallel null-distribution script uses
-`clusterSetRNGStream`, so results are reproducible for a fixed worker count. Runs with
-and without the sign-flip sensitivity analysis consume the random stream differently,
-which shifts the median gain by about 0.0005; the values above come from the run without
-sign flipping, and both are reported in the manuscript.
+Seeds are set explicitly. The parallel null-distribution script uses
+`clusterSetRNGStream`, so results are reproducible for a fixed worker count. The
+sign-flip sensitivity analysis consumes the random stream differently and shifts the
+median gain by about 0.0005; both runs use the same recorded seed.
 
 ---
 
