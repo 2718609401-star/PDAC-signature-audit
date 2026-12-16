@@ -26,7 +26,7 @@ because of size and must be downloaded and processed by the user.
 | Interquartile range | 0.527–0.574 |
 | Reaching 0.55 / 0.60 | 81/160 (50.6%) / 7/160 (4.38%) |
 | Reproducibility level 3 / borderline / level 2 | 36 / 1 / 123 |
-| Random-gene null (159 evaluable) | observed 0.550 vs null 0.531; gain 0.019; 19/158 adjusted significant |
+| Random-gene null (159 evaluable in the earlier run; 158 after final exclusions) | observed 0.550 vs null 0.531; gain 0.019; 19/158 adjusted significant |
 | Clinical increment (151 signatures, 437 pairs, 3 non-overlapping cohorts) | fixed +0.0463 (95% CI 0.0370–0.0514); re-estimated +0.0543; reverse +0.0144 |
 | PROBAST (provisional, combined) | 34 high / 126 unclear / 0 low |
 
@@ -96,7 +96,7 @@ Rscript 02_scripts/s104_W5_unified_161_nooverlap.R
 python 02_scripts/fig9_redraw_20261216.py
 
 # 7. Figure 6 (clinical increment)
-python 02_scripts/s105_fig6_nooverlap.py
+# s105_fig6_nooverlap.py is legacy (hardcodes 152 signatures / 438 pairs); see Legacy scripts above
 ```
 
 Three signatures with source-text evidence of development-cohort reuse were handled by
