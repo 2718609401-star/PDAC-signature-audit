@@ -7,8 +7,12 @@ discrimination in cohorts that did not contribute to its development, compared i
 expression-matched random gene sets, and assessed clinical increment against stage-based
 baselines.
 
-**This repository contains no patient data.** All expression and clinical data are public
-and must be downloaded by the user (see *Data sources*).
+**Data sharing.** The repository includes a harmonised, de-identified sample-level clinical
+table (`04_tables/SR_clin_harmonized.csv`) derived from the public cohorts listed below. It
+contains cohort, sample accession, overall survival time and event, age, sex, stage and
+grade; it contains no direct identifiers. Source cohorts and their access conditions are
+listed in the Data sources section. Processed expression matrices are not distributed
+because of size and must be downloaded and processed by the user.
 
 ---
 
@@ -42,6 +46,10 @@ tables are retained for provenance but **do not reproduce the submitted results*
 | GSE183795 | NCBI GEO | GSE183795 | excluded (overlaps GSE62452; r = 0.86) |
 | GSE28735 | NCBI GEO | GSE28735 | excluded (first 90 samples overlap GSE62452) |
 
+Access conditions: TCGA-PAAD data are available from GDC under the TCGA data use
+certification; E-MTAB-6134 is available from BioStudies/ArrayExpress; the GSE series are
+available from NCBI GEO under their respective data-use terms. Users must comply with
+the conditions of each source database when reusing the harmonised clinical table.
 GSE28735 and GSE183795 were excluded after checking GEO records; the primary analysis
 uses five cohorts and the clinical increment uses the three with pathological stage.
 Processed matrices belong in `01_data/processed/` (not distributed because of size).
