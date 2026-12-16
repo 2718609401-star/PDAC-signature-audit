@@ -1,6 +1,6 @@
 # Audit of prognostic gene-expression signatures in pancreatic ductal adenocarcinoma
 
-Code and derived tables for a systematic audit of **161 evaluable multigene prognostic
+Code and derived tables for a systematic audit of **160 evaluable multigene prognostic
 signatures** in PDAC, drawn from 392 eligible reports (214 with extractable gene
 coefficients). For each signature we extracted the published coefficients, recomputed
 discrimination in cohorts that did not contribute to its development, compared it with
@@ -25,7 +25,7 @@ because of size and must be downloaded and processed by the user.
 | Median C-index in independent cohorts | **0.5502** (95% CI 0.5405–0.5560) |
 | Interquartile range | 0.527–0.574 |
 | Reaching 0.55 / 0.60 | 81/160 (50.6%) / 7/160 (4.38%) |
-| Reproducibility level 3 / borderline / level 2 | 36 / 1 / 124 |
+| Reproducibility level 3 / borderline / level 2 | 36 / 1 / 123 |
 | Random-gene null (159 evaluable) | observed 0.550 vs null 0.531; gain 0.019; 19/158 adjusted significant |
 | Clinical increment (151 signatures, 437 pairs, 3 non-overlapping cohorts) | fixed +0.0463 (95% CI 0.0370–0.0514); re-estimated +0.0543; reverse +0.0144 |
 | PROBAST (provisional, combined) | 34 high / 126 unclear / 0 low |
@@ -66,6 +66,8 @@ Processed matrices belong in `01_data/processed/` (not distributed because of si
 04_tables/           derived tables: SR_* (study level), PROBAST_*, Supplementary_*
 ```
 
+**Legacy scripts.** `s102_fig9_161.py`, `s103_stats_161.py`, `s105_fig6_nooverlap.py` and `s21_clin_harmonize.R` read earlier input tables and reproduce superseded results; do not use them to regenerate the submitted outputs. The final figures were produced with `fig4_redraw_20261216.py` and `fig9_redraw_20261216.py` from the frozen tables.
+
 Scripts are numbered in execution order. Earlier versions (`_v31`, `_v40`, ...) are
 retained so that the sequence of decisions is visible. Files with a `_161` suffix are
 the current analysis set; files without it are legacy.
@@ -77,12 +79,12 @@ the current analysis set; files without it are legacy.
 ```bash
 # 1. Place processed matrices in 01_data/processed/ (see Data sources)
 
-# 2. Model-level inputs for the 161 signatures
+# 2. Model-level inputs for the 160 signatures
 #    SR_pairs_for_R_v161.csv (954 gene-coefficient pairs),
 #    SR_whitelist_161.csv, SR_main_layered_v2_161.csv
 
 # 3. Descriptive statistics / C-index summaries (Python)
-python 02_scripts/s103_stats_161.py
+# NOTE: s103_stats_161.py is legacy; use 78_report scripts / frozen tables instead
 
 # 4. Random-gene null distribution: 2,000 draws, 10 workers (~12 min)
 NULL_B=2000 NW=10 SKIP_SENS=TRUE Rscript 02_scripts/reanalysis_null_sig_par_161.R
@@ -91,7 +93,7 @@ NULL_B=2000 NW=10 SKIP_SENS=TRUE Rscript 02_scripts/reanalysis_null_sig_par_161.
 Rscript 02_scripts/s104_W5_unified_161_nooverlap.R
 
 # 6. Figure 9 (rank correlations across five cohorts)
-python 02_scripts/s102_fig9_161.py
+python 02_scripts/fig9_redraw_20261216.py
 
 # 7. Figure 6 (clinical increment)
 python 02_scripts/s105_fig6_nooverlap.py

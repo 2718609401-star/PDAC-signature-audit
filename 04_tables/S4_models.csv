@@ -124,7 +124,6 @@
 42098410,2026,8,L3,development,ledger proxy,0.5258,4,E-MTAB-6134;GSE62452;GSE57495;GSE85916,0.6925,N,0.5261,Y,0.6028,Y,0.5256,Y,0.4867,Y,EXCLUDE(GSE62452),Included without fresh adjudication,GSE62452,Carried forward. Historical flag unresolved.
 36118860,2022,5,L2,development,layered,0.5255,4,E-MTAB-6134;GSE62452;GSE57495;GSE85916,0.6000,N,0.5060,Y,0.5240,Y,0.5270,Y,0.5350,Y,REVIEW(GSE62452),Included without fresh adjudication,None,Carried forward. Historical flag unresolved.
 32490170,2020,,L2,unrecorded,unrecorded,0.5251,4,E-MTAB-6134;GSE62452;GSE57495;GSE85916,0.6230,N,0.4498,Y,0.5793,Y,0.5497,Y,0.5004,Y,None recorded,Included,None,Frozen main table
-41080575,2025,4,L2,development,layered,0.525,,,0.6810,N,0.5230,Y,,N,,N,0.5270,Y,EXCLUDE(GSE85916),Excluded from main analysis (A1 decision 2026-12-16),GSE85916,GSE85916 was used in WGCNA module detection/feature selection (Methods L79); after excluding it only E-MTAB-6134 remains (<2 independent cohorts).
 36428747,2022,12,L2,development,ledger proxy,0.5246,3,E-MTAB-6134;GSE57495;GSE85916,0.7152,N,0.4905,Y,0.5289,N,0.6360,Y,0.5246,Y,None recorded,Included,None,Frozen main table
 42351681,2026,3,L3,development,layered,0.524,4,E-MTAB-6134;GSE62452;GSE57495;GSE85916,0.6260,N,0.5240,Y,0.5240,Y,0.5610,Y,0.5040,Y,None recorded,Included,None,Frozen main table
 32181755,2020,8,L2,development,layered,0.5235,4,E-MTAB-6134;GSE62452;GSE57495;GSE85916,0.6610,N,0.4890,Y,0.5250,Y,0.5230,Y,0.5240,Y,None recorded,Included,None,Frozen main table
