@@ -8,9 +8,10 @@ expression-matched random gene sets, and assessed clinical increment against sta
 baselines.
 
 **Data sharing.** The repository includes a harmonised, de-identified sample-level clinical
-table (`04_tables/SR_clin_harmonized.csv`) derived from the public cohorts listed below. It
-contains cohort, sample accession, overall survival time and event, age, sex, stage and
-grade; it contains no direct identifiers. Source cohorts and their access conditions are
+table (`04_tables/SR_clin_harmonized.csv`) assembled from TCGA-PAAD, E-MTAB-6134,
+GSE85916, GSE62452 and GSE57495 (671 rows). It contains cohort, sample accession,
+overall survival time and event, age, sex, stage, grade and T stage; it contains no
+direct identifiers. GSE85916 has no staging data and is not represented in the staging-based increment analysis. Source cohorts and their access conditions are
 listed in the Data sources section. Processed expression matrices are not distributed
 because of size and must be downloaded and processed by the user.
 
@@ -20,14 +21,14 @@ because of size and must be downloaded and processed by the user.
 
 | Quantity | Value |
 |---|---|
-| Eligible reports / with coefficients / main analysis | 392 / 214 / **161** |
-| Median C-index in independent cohorts | **0.5500** (95% CI 0.5405–0.5560) |
+| Eligible reports / with coefficients / main analysis | 392 / 214 / **160** |
+| Median C-index in independent cohorts | **0.5502** (95% CI 0.5405–0.5560) |
 | Interquartile range | 0.527–0.574 |
-| Reaching 0.55 / 0.60 | 81/161 (50.3%) / 7/161 (4.35%) |
+| Reaching 0.55 / 0.60 | 81/160 (50.6%) / 7/160 (4.38%) |
 | Reproducibility level 3 / borderline / level 2 | 36 / 1 / 124 |
-| Random-gene null (159 evaluable) | observed 0.550 vs null 0.531; gain 0.019; 21/159 adjusted significant |
-| Clinical increment (152 signatures, 438 pairs, 3 non-overlapping cohorts) | fixed +0.0472 (95% CI 0.0370–0.0518); re-estimated +0.0543; reverse +0.0143 |
-| PROBAST (provisional, combined) | 35 high / 126 unclear / 0 low |
+| Random-gene null (159 evaluable) | observed 0.550 vs null 0.531; gain 0.019; 19/158 adjusted significant |
+| Clinical increment (151 signatures, 437 pairs, 3 non-overlapping cohorts) | fixed +0.0463 (95% CI 0.0370–0.0514); re-estimated +0.0543; reverse +0.0144 |
+| PROBAST (provisional, combined) | 34 high / 126 unclear / 0 low |
 
 An older analysis of 125 signatures (median 0.547) is superseded; earlier scripts and
 tables are retained for provenance but **do not reproduce the submitted results**.

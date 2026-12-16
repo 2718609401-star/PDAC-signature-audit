@@ -1,0 +1,26 @@
+﻿measure,value,unit_or_denominator,source
+Sources,928 + 884 + 1216 = 3028,entries before cross-source deduplication,"79 lines 41-52, S1; 928 = widened PubMed search (00_检索重跑报告)"
+Flow,"1298 unique, 477 prior, 821 new, 151 candidates",records,65 sections II-IV
+Update,62 + 21 + 17 recovered = 100,new records retained,65 lines 95-99 and 120-125
+Eligibility,"392 total, 214 with weights (54.6%), 178 other",reports,79 lines 32-33 and 60-63
+Eligibility for scoring,"214 - 50 = 164, minus 3 = 161, minus 1 (41080575 A1) = 160",reports,"full_table_C.csv, status field and 81 section 1"
+Primary,"0.5502 (95% CI 0.5405-0.5560), IQR 0.527-0.574",160 signatures,78 Markdown lines 36-41; median CI 0.5405-0.5560 (frozen)
+Thresholds,"81 at 0.55 (50.6%), 7 at 0.60 (4.38%)",160 signatures,"full_table_C.csv, S4 primary, 78 lines 40-41"
+Coverage,"153, 159, 156, 154, 159",available signature measurements by cohort,"78 lines 45-51, S3 in order"
+Paired comparison,"+0.100 (0.094-0.104), 145 positive",154 paired signatures of all roles,"78 line 53, S4"
+Recorded roles,"142 development, 8 validation, 3 unused, 7 unspecified",160 signatures,"78 section II, S4 includes administrative proxies"
+Validation label,"+0.002, 5 positive",8 labelled signatures,"79 lines 94-96, S4 and B5"
+Year and size,"2015-2026, 40 in 2022, 97 small and 61 larger, 3 missing",160 signatures,"78 section II, S4"
+Level,"36 level 3 (22.5%), one borderline, 123 level 2",160 signatures,"78 sections I-II, S4"
+Level medians,"0.539 and 0.552, two and five at 0.60",36 level 3 and 124 level 2,78 lines 63-65. S10 supplies full precision
+Identifier information,"3 present, 7 partial, 26 undetected, 0 complete dual criteria",36 level 3,S9. Identifier information does not certify a release
+Registered full reconstruction,0 confirmed,160 assessed hierarchically,"79 lines 67-70, S9 for those meeting the first criterion"
+Rank correlations,-0.01 to 0.22 vs TCGA and 0.08 to 0.55 among others,147 complete signatures,78 lines 111-119 and Figure9_spearman_161.csv
+Random benchmark,"0.550 vs 0.531, gain 0.019, median p 0.172, 51 nominal, 19 adjusted",159 evaluable signatures,78 section III.1 and B4_frozen.csv
+Sign flips,25 adjusted,159 signatures,"B4.R p_flip_bh, B=2000"
+PROBAST,"34 high, 126 unclear, 0 low",160 provisional assessments,S6 and S15
+Reporting,11 items,121 earlier + 40 added,S11 and S11b
+Code review,1 A in 43 historical and 1 A in 57 complementary,two separately defined reviews,"79 lines 197-205, S16, S16b and S16c"
+Selected signatures,"7 models, 23 counted pairs",160 screened,S4 and S14
+Historical exclusion warnings,12 historical flags reviewed,model-cohort pairs,S4 prior_exclusion_still_counted; three sources showed development use and were removed
+Clinical increment,0.0463 (95% CI 0.0370-0.0514); 0.0543 re-estimated; 0.0144 reverse,"151 signatures / 437 pairs, 3 non-overlap cohorts","SR_W5_unified_161_nooverlap.csv, s104"
