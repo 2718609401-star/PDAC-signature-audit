@@ -16,7 +16,7 @@ Level medians,"0.539 and 0.552, two and five at 0.60",36 level 3 and 123 level 2
 Identifier information,"3 present, 7 partial, 26 undetected, 0 complete dual criteria",36 level 3,S9. Identifier information does not certify a release
 Registered full reconstruction,0 confirmed,160 assessed hierarchically,"79 lines 67-70, S9 for those meeting the first criterion"
 Rank correlations,-0.01 to 0.21 vs TCGA and 0.079 to 0.548 among others,147 complete signatures,78 lines 111-119 and Figure9_spearman_161.csv
-Random benchmark,"0.550 vs 0.531, gain 0.019, median p 0.172, 51 nominal, 19 adjusted | 158 signatures",159 evaluable signatures,78 section III.1 and B4_frozen.csv
+Random benchmark,"0.550 vs 0.531, gain 0.019, median p 0.172, 51 nominal, 19 adjusted | 158 signatures",158 evaluable signatures,78 section III.1; recomputed null table SR_random_null_sig_161_B2000.csv
 Sign flips,"25 adjusted (earlier run, not rerun after final exclusions)",159 signatures (earlier run),"B4.R p_flip_bh, B=2000"
 PROBAST,"34 high, 126 unclear, 0 low | 160 models",160 provisional assessments,S6 and S15
 Reporting,11 items | 160 reports,120 earlier + 40 added,S11 and S11b
