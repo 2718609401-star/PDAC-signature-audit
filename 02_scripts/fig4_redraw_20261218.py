@@ -72,7 +72,7 @@ def main():
 
     rows_sorted = sorted(rows, key=lambda r: float(r["delta"]))
     fig, a = start("Observed and random-signature discrimination",
-                   f"{n} signatures  /  highlighted models passed Benjamini–Hochberg adjustment")
+                   f"{n} signatures  /  red points passed Benjamini–Hochberg adjustment (p < 0.05)")
     a.remove()
     a, b = fig.subplots(1, 2, gridspec_kw={"wspace": .36})
     # leave room above the panels for the A/B labels
@@ -87,6 +87,7 @@ def main():
                   s=17, color=c, alpha=.85, label=label, linewidths=0)
     a.set_xticks([.520, .524, .528, .532, .536])
     a.plot([.519, .536], [.519, .536], ls="--", lw=1, c=navy)
+    a.text(.5335, .533, "y = x", fontsize=8, color=navy)
     a.set(xlabel="Median of matched null", ylabel="Observed C-index",
           xlim=(.519, .536), ylim=(.47, .682))
     a.legend(frameon=False, fontsize=8, loc="upper left")
