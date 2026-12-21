@@ -1,0 +1,50 @@
+﻿Section/Topic,Checklist item,Reported in,Note
+TITLE — Title,,,
+1,Identify the report as a systematic review.,Title page,Title identifies the report as a systematic audit of 160 models
+ABSTRACT — Abstract,,,
+2,See the PRISMA 2020 for Abstracts checklist.,Abstract,Structured summary; PROSPERO number and word count reported
+INTRODUCTION — Rationale,,,
+3,Describe the rationale for the review in the context of existing knowledge.,Introduction,Reported
+4,Provide an explicit statement of the objective(s) or question(s).,"Introduction, final paragraph",Reported
+METHODS — Eligibility criteria,,,
+5,Specify the inclusion and exclusion criteria and how studies were grouped for the syntheses.,"Methods, Eligibility and reporting scale",Levels 1-4 defined
+6,Specify all information sources searched and the date each was last searched.,"Methods, Search strategy","PubMed, Europe PMC, WoS, Embase; 2 Dec 2026"
+7,Present the full search strategies for all sources.,"Methods, Search strategy + S1",S1 records search strings and date boundaries
+8,"Specify the selection process, number of reviewers, independence, automation tools.","Methods, Screening and quality control","One reviewer led; a second reviewer independently screened the earlier pool (95.8% agreement, κ 0.714 on 312 records) and the 40 added reports; paired decisions unavailable for the expanded pools"
+9,"Specify the data collection process, number of reviewers, independence, verification.","Methods, Data extraction",Single lead reviewer; coefficient recovery and verification described
+10a,List and define all outcomes for which data were sought.,"Methods, Outcomes and scoring",C-index and clinical increment defined
+10b,List and define all other variables sought; describe assumptions about missing information.,"Methods, Data extraction + S3/S4","Cohort, sample, event and covariate fields; unavailable material kept distinct from absent coefficients"
+11,"Specify the risk-of-bias assessment methods, tools, number of reviewers, independence, automation.","Methods, Risk of bias assessment + S6/S7/S15","Earlier 125-model assessment (2,500 judgements): 85.0% agreement, κ 0.776 after rule harmonisation; 40 additions independently rated by a second reviewer using locked criteria; literature tools located source passages; ratings provisional"
+12,Specify the effect measures used in the synthesis or presentation.,"Methods, Statistical analysis",Harrell C-index and median differences
+13a,Describe the processes used to decide which studies were eligible for each synthesis.,"Methods, Eligibility and scoring",Reported
+13b,Describe methods required to prepare data for presentation or synthesis.,"Methods, Cohort-adapted standardisation",Reported
+13c,Describe methods used to tabulate or visually display results.,"Methods, Statistical analysis + Figures",Reported
+13d,Describe methods used to synthesize results and rationale for the choice.,"Methods, Statistical analysis",Descriptive synthesis; no meta-analysis
+13e,Describe methods used to explore possible causes of heterogeneity.,"Methods, Subgroup and permutation analyses + S10",Reported
+13f,Describe any sensitivity analyses conducted to assess robustness.,"Methods, Risk of bias assessment",Three PROBAST mappings reported (28/132; 153/7; 132/28)
+14,Describe methods used to assess risk of bias due to missing results.,"Methods, Reporting assessment",Reporting checklist used; no formal small-study assessment
+15,Describe methods used to assess certainty in the body of evidence.,Not applicable,No pooled certainty assessment; audit of primary reporting
+RESULTS — Study selection,,,
+16a,"Describe the results of the search and selection process, ideally with a flow diagram.","Results, Study selection + Figure 1",3028→1298→821→151→100 additions→392→387 unique→214→164→160
+16b,"Cite studies that appeared to meet inclusion criteria but were excluded, and explain why.","Results, Exclusions + S4","Twelve historical flags, outcome-driven cut-off, feature screening and sample overlap exclusions documented"
+17,Cite each included study and present its characteristics.,Supplementary Tables S3 and S4,160 models and cohorts listed
+18,Present assessments of risk of bias for each included study.,"Results, PROBAST + S15",28 high / 132 unclear / 0 low
+19,For each outcome present summary statistics and effect estimates with precision.,Results + S14,C-indices and bootstrap intervals reported
+20a,"For each synthesis, summarise characteristics and risk of bias among contributing studies.",Results + S15,Reported
+20b,Present results of all statistical syntheses conducted.,Results,Descriptive synthesis; no meta-analysis
+20c,Present results of all investigations of possible causes of heterogeneity.,Results + S10,Reported
+20d,Present results of all sensitivity analyses.,"Results, PROBAST",Three mappings reported
+21,Present assessments of risk of bias due to missing results for each synthesis.,"Discussion, Limitations",Acknowledged; no formal assessment
+22,Present assessments of certainty in the body of evidence for each outcome.,Not applicable,No certainty assessment performed
+DISCUSSION — Discussion,,,
+23a,Provide a general interpretation of the results in the context of other evidence.,"Discussion, Principal findings",Reported
+23b,Discuss limitations of the evidence included in the review.,"Discussion, Limitations",Reported
+23c,Discuss limitations of the review processes used.,"Discussion, Limitations","Single lead reviewer, AI-assisted ratings, retrospective registration disclosed"
+23d,"Discuss implications for practice, policy and future research.","Discussion, Interpretation and Comparison",Reported
+OTHER INFORMATION — Registration and protocol,,,
+24a,"Provide registration information, including register name and number, or state not registered.","Methods, Protocol and registration",PROSPERO CRD420261602870; retrospective registration disclosed
+24b,"Indicate where the protocol can be accessed, or state that no protocol was prepared.","Methods, Protocol and registration",Protocol not separately prepared; see Methods
+24c,Describe and explain any amendments to registration or protocol information.,"Methods, Protocol and registration",Amendment 7 Dec 2026
+25,Describe sources of financial or non-financial support and the role of funders.,"Declarations, Funding",NSFC 82102925; funder had no role
+26,Declare any competing interests of review authors.,"Declarations, Competing interests",None declared
+27,"Report availability of data, code and other materials and where they can be found.","Declarations, Availability of data and materials",GitHub repository and Zenodo DOI 10.5281/zenodo.25478449
