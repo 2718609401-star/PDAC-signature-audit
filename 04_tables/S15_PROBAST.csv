@@ -1,6 +1,6 @@
 ﻿Model ID,Batch,Q1.1,Q1.2,Q2.1,Q2.2,Q2.3,Q3.1,Q3.2,Q3.3,Q3.4,Q3.5,Q3.6,Q4.1,Q4.2,Q4.3,Q4.4,Q4.5,Q4.6,Q4.7,Q4.8,Q4.9,D1,D2,D3,D4,Overall
 35002712,Legacy,Y,NI,Y,PY,Y,Y,PY,Y,Y,Y,PY,NI,Y,NI,NI,PN,PY,Y,Y,Y,unclear,low,low,unclear,unclear
-41942785,Added,Y,NI,PY,PY,Y,Y,NI,Y,PY,PY,NI,PY,Y,NI,NI,PN,PY,PN,Y,NI,unclear,low,unclear,unclear,unclear
+41942785,Added,Y,NI,PY,PY,Y,Y,NI,Y,PY,PY,NI,PY,PN,NI,NI,PN,PY,PN,Y,NI,unclear,low,unclear,high,high
 32958051,Added,Y,Y,PY,PY,Y,Y,PY,Y,PY,PY,PY,NI,Y,PY,PN,PN,PY,Y,Y,NI,low,low,low,unclear,unclear
 33731794,Legacy,Y,NI,Y,PY,Y,Y,PY,Y,Y,Y,PY,Y,Y,NI,PY,PN,PY,Y,Y,Y,unclear,low,low,unclear,unclear
 36727081,Legacy,Y,NI,Y,PY,Y,Y,PY,Y,Y,Y,PY,NI,Y,NI,NI,PN,PY,Y,Y,Y,unclear,low,low,unclear,unclear

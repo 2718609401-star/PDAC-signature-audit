@@ -31,7 +31,7 @@ because of size and must be downloaded and processed by the user.
 | Reproducibility level 3 / borderline / level 2 | 36 / 1 / 123 |
 | Random-gene null (160 signatures, 2,000 draws, seed 20261207) | observed 0.55005 vs null 0.5305; median gain 0.0191; 50/160 nominal (31%) and 16/160 Benjamini–Hochberg adjusted (10%) |
 | Clinical increment (151 signatures, 437 pairs, 3 non-overlapping cohorts) | fixed +0.0463 (95% CI 0.0370–0.0514); re-estimated +0.0543; reverse +0.0144 |
-| PROBAST (provisional, combined) | 34 high / 126 unclear / 0 low |
+| PROBAST (provisional, combined) | 29 high / 131 unclear / 0 low; sensitivity 1 (Q4.5 PN alone) 153/7; sensitivity 2 (broad Q4.2) 133/27 |
 
 An older analysis of 125 signatures (median 0.547) is superseded; earlier scripts and
 tables are retained for provenance but **do not reproduce the submitted results**.
@@ -75,7 +75,8 @@ Scripts that regenerate them from `04_tables/`:
 | Figure | Script | Input |
 |---|---|---|
 | Fig1 | `02_scripts/fig1_redraw_20261221.py` | flow counts fixed in the manuscript (387 / 173) |
-| Fig2, Fig5, Fig6, Fig7, FigS14, FigS15 | `02_scripts/figs_redraw_20261216.py` | `S4_models.csv`, `S15_PROBAST.csv`, `S11_reporting.csv`, `S14.csv`, `SR_W5_unified_161_nooverlap.csv` |
+| Fig2, Fig5, Fig7, FigS14 | `02_scripts/figs_redraw_20261216.py` | `S4_models.csv`, `S15_PROBAST.csv`, `S11_reporting.csv`, `S14.csv`, `SR_W5_unified_161_nooverlap.csv` |
+| Fig6 (PROBAST domains), FigS15 (signalling questions) | `02_scripts/fig6_s15_tiff_20261221.py` | `S15_PROBAST.csv` (final two-reviewer ratings) |
 | Fig3 | `02_scripts/fig3_roles_20261221.py --plot` | `S4_models.csv` (also prints the three bootstrap intervals) |
 | Fig4 | `02_scripts/fig4_redraw_20261218.py` | `SR_random_null_sig_161_B2000.csv` |
 | Fig8 | `02_scripts/fig8_cohort_correlation_20261216.py` | `Figure9_matrix_161x5.csv` (file name keeps the legacy Fig9 suffix) |

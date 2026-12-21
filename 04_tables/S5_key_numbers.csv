@@ -1,4 +1,4 @@
-﻿measure,value,unit_or_denominator,source
+measure,value,unit_or_denominator,source
 Sources,3028 = 928 + 884 + 1216,entries before cross-source deduplication,"79 lines 41-52, S1; 928 = widened PubMed search (00_检索重跑报告)"
 Flow,"1298 unique, 477 prior, 821 new, 151 candidates",records,65 sections II-IV
 Update,62 + 21 + 17 recovered = 100,new records retained,65 lines 95-99 and 120-125
@@ -18,7 +18,7 @@ Registered full reconstruction,0 confirmed,160 assessed hierarchically,"79 lines
 Rank correlations,-0.01 to 0.21 vs TCGA and 0.079 to 0.548 among others,147 complete signatures,"S4, all five available scores irrespective of use_ flags. Figure 8."
 Random benchmark,50 nominal (31%) and 16 adjusted (10%); median empirical p 0.174; median delta 0.0191,160 signatures,"S17 and Figure 4. Re-run after the ten additional exclusions; 2,000 draws per signature; seed 20261207; BH applied to unrounded p values."
 Sign flips,25 adjusted in a separate historical analysis only,159 signatures in an earlier run,Historical analysis only; not directly comparable (earlier 159-signature set); not rerun after the final exclusions.
-PROBAST,"34 high, 126 unclear, 0 low | 160 models",160 provisional assessments,S6 and S15
+PROBAST,"29 high, 131 unclear, 0 low | 160 models",160 provisional assessments,S6 and S15
 Reporting,11 items | 160 reports,120 earlier + 40 added,S11 and S11b
 Code review,1 A in 43 historical and 1 A in 57 complementary,two separately defined reviews,"79 lines 197-205, S16, S16b and S16c"
 Selected signatures,"7 models, 23 counted pairs",160 screened,S4 and S14

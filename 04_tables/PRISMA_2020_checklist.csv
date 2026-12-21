@@ -1,4 +1,4 @@
-﻿Section/Topic,Checklist item,Reported in,Note
+Section/Topic,Checklist item,Reported in,Note
 TITLE — Title,,,
 1,Identify the report as a systematic review.,Title page,Title identifies the report as a systematic audit of 160 models
 ABSTRACT — Abstract,,,
@@ -28,12 +28,12 @@ RESULTS — Study selection,,,
 16a,"Describe the results of the search and selection process, ideally with a flow diagram.","Results, Study selection + Figure 1",3028→1298→821→151→100 additions→392→387 unique→214→164→160
 16b,"Cite studies that appeared to meet inclusion criteria but were excluded, and explain why.","Results, Exclusions + S4","Twelve historical flags, outcome-driven cut-off, feature screening and sample overlap exclusions documented"
 17,Cite each included study and present its characteristics.,Supplementary Tables S3 and S4,160 models and cohorts listed
-18,Present assessments of risk of bias for each included study.,"Results, PROBAST + S15",28 high / 132 unclear / 0 low
+18,Present assessments of risk of bias for each included study.,"Results, PROBAST + S15",29 high / 131 unclear / 0 low
 19,For each outcome present summary statistics and effect estimates with precision.,Results + S14,C-indices and bootstrap intervals reported
 20a,"For each synthesis, summarise characteristics and risk of bias among contributing studies.",Results + S15,Reported
 20b,Present results of all statistical syntheses conducted.,Results,Descriptive synthesis; no meta-analysis
 20c,Present results of all investigations of possible causes of heterogeneity.,Results + S10,Reported
-20d,Present results of all sensitivity analyses.,"Results, PROBAST",Three mappings reported
+20d,Present results of all sensitivity analyses.,"Results, PROBAST",Primary 29/131; sensitivity 1 (Q4.5 alone) 153/7; sensitivity 2 (broad Q4.2) 133/27
 21,Present assessments of risk of bias due to missing results for each synthesis.,"Discussion, Limitations",Acknowledged; no formal assessment
 22,Present assessments of certainty in the body of evidence for each outcome.,Not applicable,No certainty assessment performed
 DISCUSSION — Discussion,,,
