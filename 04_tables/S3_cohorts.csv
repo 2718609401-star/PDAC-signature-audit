@@ -1,0 +1,6 @@
+﻿Cohort,Patients,Deaths,Stage_available,Grade_available,Age_available,Used_in_recalculation,Used_in_clinical_increment,available_scores,counted_for_primary
+TCGA-PAAD,176,93,174,174,176,Yes,Yes,153,0
+E-MTAB-6134,288,181,0,288,0,Yes,No,159,152
+GSE62452,65,49,65,64,0,Yes,Yes,156,139
+GSE57495,63,42,63,0,0,Yes,Yes,154,145
+GSE85916,79,57,0,0,0,Yes,No,159,159

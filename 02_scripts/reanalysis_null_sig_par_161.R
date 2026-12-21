@@ -93,19 +93,22 @@ one_sig <- function(pid) {
   for (i in seq_len(B)) {
     cs <- c(); cf <- c()
     for (co in allow) {
+      m <- EXPRS[[co]]; sv <- SURV[SURV$cohort == co, ]
+      cols <- intersect(sv$sample_id, colnames(m))
+      if (length(cols) < 30) next
+      if (mean(genes %in% rownames(m)) < 0.8) next
+      gav <- genes[genes %in% rownames(m)]
+      cav <- coefs[genes %in% rownames(m)]
       stt <- STRATA[[co]]
-      gg <- character(length(genes))
-      for (j in seq_along(genes)) {
-        s <- stt[genes[j]]
+      gg <- character(length(gav))
+      for (j in seq_along(gav)) {
+        s <- stt[gav[j]]
         if (is.na(s)) { gg[j] <- NA; next }
         pool <- names(stt)[stt == s]
         pool <- setdiff(pool, genes)
         gg[j] <- if (length(pool) > 0) sample(pool, 1) else NA
       }
       if (anyNA(gg)) next
-      m <- EXPRS[[co]]; sv <- SURV[SURV$cohort == co, ]
-      cols <- intersect(sv$sample_id, colnames(m))
-      if (length(cols) < 30) next
       x <- m[gg, cols, drop = FALSE]
       vv <- apply(x, 1, var, na.rm = TRUE); kk <- is.finite(vv) & vv > 0
       if (sum(kk) < 2) next
@@ -113,13 +116,13 @@ one_sig <- function(pid) {
       okc <- !is.na(s$os_time_months) & !is.na(s$os_event) & s$os_time_months > 0
       if (sum(okc) < 30 || sum(s$os_event[okc] == 1) < 10) next
       z <- t(scale(t(x[kk, , drop = FALSE])))
-      sc <- as.numeric(colSums(z * coefs[kk]))
+      sc <- as.numeric(colSums(z * cav[kk]))
       d <- data.frame(t = s$os_time_months[okc], e = s$os_event[okc], sc = sc[okc])
       fit <- try(coxph(Surv(t, e) ~ sc, data = d), silent = TRUE)
       if (!inherits(fit, "try-error"))
         cs <- c(cs, as.numeric(concordance(fit)$concordance))
       if (!SKIP_SENS) {
-        sb <- coefs * sample(c(-1, 1), length(coefs), replace = TRUE)
+        sb <- cav * sample(c(-1, 1), length(cav), replace = TRUE)
         sc2 <- as.numeric(colSums(z * sb[kk]))
         d2 <- data.frame(t = s$os_time_months[okc], e = s$os_event[okc], sc2 = sc2[okc])
         fit2 <- try(coxph(Surv(t, e) ~ sc2, data = d2), silent = TRUE)
@@ -142,7 +145,7 @@ one_sig <- function(pid) {
     null_med = round(median(ns), 4),
     null_q95 = round(quantile(ns, .95, names = FALSE), 4),
     delta = round(T_true - median(ns), 4),
-    p_emp = round((sum(ns >= T_true) + 1) / (length(ns) + 1), 5),
+    p_emp = (sum(ns >= T_true) + 1) / (length(ns) + 1),
     n_null = length(ns), stringsAsFactors = FALSE)
 
   out$null_med_flip <- NA_real_; out$delta_flip <- NA_real_
@@ -152,7 +155,7 @@ one_sig <- function(pid) {
     if (length(nf) >= 20) {
       out$null_med_flip <- round(median(nf), 4)
       out$delta_flip <- round(T_true - median(nf), 4)
-      out$p_flip <- round((sum(nf >= T_true) + 1) / (length(nf) + 1), 5)
+      out$p_flip <- (sum(nf >= T_true) + 1) / (length(nf) + 1)
       out$n_flip <- length(nf)
     }
   }
@@ -189,12 +192,12 @@ res <- parLapply(cl, sig_ids, one_sig, chunk.size = 1)
 say("耗时 ", round(as.numeric(difftime(Sys.time(), t0, units = "mins")), 1), " 分钟")
 
 o <- do.call(rbind, res[!sapply(res, is.null)])
-o$p_bh <- round(p.adjust(o$p_emp, method = "BH"), 5)
+o$p_bh <- p.adjust(o$p_emp, method = "BH")
 # 统一 flip 列（未做或无有效抽样时补 NA），避免 rbind 列不一致
 if (!SKIP_SENS) {
   for (cc in c("null_med_flip", "delta_flip", "p_flip", "n_flip"))
     if (!cc %in% names(o)) o[[cc]] <- NA
-  o$p_flip_bh <- round(p.adjust(o$p_flip, method = "BH"), 5)
+  o$p_flip_bh <- p.adjust(o$p_flip, method = "BH")
 }
 outfn <- sprintf("04_tables/SR_random_null_sig_161_B%d%s.csv", B,
                  if (SKIP_SENS) "" else "_flip")
