@@ -119,12 +119,11 @@ python 02_scripts/fig4_redraw_20261218.py
 python 02_scripts/fig8_cohort_correlation_20261216.py
 ```
 
-After source review, 12 historically flagged signature–cohort pairs were excluded, together
-with one pair whose cut-off was informed by survival outcomes, one pair with direct sample
-overlap and nine pairs affected by feature screening, subtype derivation or model
-selection, leaving 595 eligible pairs. One signature fell below the 0.55 threshold
-(39279964, 0.5503 to 0.5341) and the seven signatures reaching 0.60 were unchanged.
-Undetected sample overlap or development use may still affect the remaining estimates.
+Following source review, we excluded 14 signature–cohort pairs across 12 signatures, comprising
+12 historically flagged pairs, one additional outcome-driven cut-off exclusion and one additional
+sample-overlap exclusion. This left 595 eligible signature–cohort pairs. One signature fell below
+the 0.55 threshold (39279964, 0.5503 to 0.5341) and the seven signatures reaching 0.60 were
+unchanged. Undetected sample overlap or development use may still affect the remaining estimates.
 
 ---
 
