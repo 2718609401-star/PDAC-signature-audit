@@ -1,5 +1,7 @@
 # Audit of prognostic gene-expression signatures in pancreatic ductal adenocarcinoma
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25478449.svg)](https://doi.org/10.5281/zenodo.25478449)
+
 Code and derived tables for a systematic audit of **160 evaluable multigene prognostic
 signatures** in PDAC, drawn from **387 unique eligible reports** (214 with extractable gene
 coefficients, 55.3%). For each signature we extracted the published coefficients, recomputed
