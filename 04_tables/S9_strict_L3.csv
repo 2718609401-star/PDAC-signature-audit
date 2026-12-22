@@ -1,0 +1,37 @@
+﻿id,level,batch,identifier,training_constants,both,evidence
+35694712,L3,Legacy,N,N,N,no keyword hit in full text
+35150061,L3,Legacy,P,N,N,platform and log2(norm_count+1) stated; no ID version
+35953822,L3,Legacy,P,N,N,GPL platform IDs only
+35719923,L3,Added,N,N,N,Body and available supplement. No versioned mapping or reusable training constants located.
+34887861,L3,Legacy,Y,N,N,gene IDs converted via GFF3 GENCODE; probes matched with manufacturer annotation
+35755810,L3,Legacy,N,N,N,no keyword hit in full text
+38510315,L3,Legacy,N,P,N,four datasets 'standardized to be merged'; no parameters
+38828350,L3,Legacy,Y,N,N,gene name converted from Ensembl ID via Ensembl database
+37391503,L3,Legacy,N,N,N,no keyword hit in full text
+35419022,L3,Legacy,N,P,N,"Z-score mentioned for pathway enrichment, not for the score"
+35789607,L3,Legacy,P,N,N,GPL15048 platform only
+35756487,L3,Legacy,N,N,N,no keyword hit in full text
+42724844,L3,Legacy,P,N,N,Agilent as plate reader vendor only
+42184045,L3,Added,N,N,N,Body and Tables 1-18 in nested archive. Table 1 gives symbols. No release or training constants located.
+35974300,L3,Legacy,N,N,N,"'standardized treatment' refers to therapy, not data"
+35488119,L3,Legacy,N,N,N,no keyword hit in full text
+38428843,L3,Added,N,N,N,P4 reports Z-score scaling across platforms. No training means or SDs located.
+34660806,L3,Legacy,P,N,N,GPL platform IDs only
+35831362,L3,Legacy,N,N,N,gene symbol used in database query only
+39748113,L3,Legacy,P,N,N,Agilent mentioned as instrument vendor only
+39640482,L3,Added,N,N,N,P10 describes feature standardisation. No training constants located.
+42164145,L3,Legacy,N,N,N,no keyword hit in full text
+33584809,L3,Legacy,N,N,N,no keyword hit in full text
+34262410,L3,Legacy,N,N,N,no keyword hit in full text
+42098410,L3,Added,N,N,N,P48 and P51 describe log transformation and batch adjustment. No training constants located.
+42351681,L3,Legacy,N,N,N,mean+/-SD for replicates only
+31102348,L3,Legacy,N,N,N,no platform or ID statement in methods
+39430819,L3,Legacy,N,N,N,no keyword hit in full text
+34090418,L3,Legacy,Y,N,N,gene IDs converted to symbol using GFF3 from GENCODE; probes annotated
+36518628,L3,Legacy,P,N,N,GPL platform IDs only
+36817451,L3,Legacy,N,N,N,no keyword hit in full text
+41572218,L3,Legacy,N,N,N,no keyword hit in full text
+35342302,L3,Legacy,N,P,N,'centralized and standardized by the Scale function'; parameters not stated
+35942290,L3,Legacy,N,N,N,no keyword hit in full text
+35198564,L3,Legacy,N,N,N,no keyword hit in full text
+40251364,L3,Added,N,N,N,Body text searched. No versioned mapping or reusable training constants located.

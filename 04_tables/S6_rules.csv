@@ -1,9 +1,9 @@
 ﻿item,rule,high,unclear,low
-D1,N or PN triggers high. Otherwise NI gives unclear. All Y or PY gives low.,1,119,40
-D2,As for D1.,2,1,157
-D3,"As for D1. Added batch checks endpoint definition, ascertainment and timing. Legacy batch carried forward.",0,36,124
-D4,"High if Q4.1 or Q4.2 is PN, Q4.8 is N, or both Q4.5 and Q4.8 are PN. Otherwise any NI, N or PN gives unclear.",26,134,0
-Overall,Worst domain. This is the project mapping.,29,131,0
-Sensitivity,Additionally treat Q4.5 PN alone as sufficient for high risk.,153,7,0
+D1,N or PN triggers high. Otherwise NI gives unclear. All Y or PY gives low.,1,118,40
+D2,As for D1.,2,1,156
+D3,"As for D1. Added batch checks endpoint definition, ascertainment and timing. Legacy batch carried forward.",0,36,123
+D4,"High if Q4.1 or Q4.2 is PN, Q4.8 is N, or both Q4.5 and Q4.8 are PN. Otherwise any NI, N or PN gives unclear.",26,133,0
+Overall,Worst domain. This is the project mapping.,29,130,0
+Sensitivity,Additionally treat Q4.5 PN alone as sufficient for high risk.,152,7,0
 Q4.2,Dichotomisation of predictors for fitting is distinct from grouping the final score for display. No retrospective recoding of plots.,NA,NA,NA
-Sensitivity2,Apply earlier broad Q4.2 definition (risk-score grouping counts as dichotomisation).,133,27,0
+Sensitivity2,Apply earlier broad Q4.2 definition (risk-score grouping counts as dichotomisation).,132,27,0

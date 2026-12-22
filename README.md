@@ -2,18 +2,22 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25478448.svg)](https://doi.org/10.5281/zenodo.25478448)
 
-Code and derived tables for a systematic audit of **160 evaluable multigene prognostic
-signatures** in PDAC, drawn from **387 unique eligible reports** (214 with extractable gene
-coefficients, 55.3%). For each signature we extracted the published coefficients, recomputed
-discrimination in cohorts that did not contribute to its development, compared it with
-expression-matched random gene sets, and assessed clinical increment against stage-based
-baselines.
+Code and derived tables for a systematic audit of **159 evaluable multigene prognostic
+signatures** in PDAC, drawn from **387 unique eligible reports** (214 with extractable
+scoring coefficients, 55.3%, including coefficients for ordered gene-pair indicators).
+For each signature we extracted the published coefficients, recomputed discrimination in
+cohorts that did not contribute to its development, compared it with expression-matched
+random gene sets, and assessed clinical increment against stage-based baselines.
+
+**Release:** v1.5 (22 December 2026), 159 signatures / 583 eligible signature–cohort pairs.
+The previous 160-model release is tag `v1.4` and remains in the same Zenodo series.
 
 **Data sharing.** The repository includes a harmonised, de-identified sample-level clinical
 table (`04_tables/SR_clin_harmonized.csv`) assembled from TCGA-PAAD, E-MTAB-6134,
 GSE85916, GSE62452 and GSE57495 (671 rows). It contains cohort, sample accession,
 overall survival time and event, age, sex, stage, grade and T stage; it contains no
-direct identifiers. GSE85916 has no staging data and is not represented in the staging-based increment analysis. Source cohorts and their access conditions are
+direct identifiers. GSE85916 has no staging data and is not represented in the
+staging-based increment analysis. Source cohorts and their access conditions are
 listed in the Data sources section. Processed expression matrices are not distributed
 because of size and must be downloaded and processed by the user.
 
@@ -23,18 +27,33 @@ because of size and must be downloaded and processed by the user.
 
 | Quantity | Value |
 |---|---|
-| Eligible reports / with coefficients / main analysis | 387 / 214 (55.3%) / **160** |
-| Eligible signature–cohort pairs | 595 |
-| Median C-index in independent cohorts | **0.5495** (95% CI 0.5405–0.5553) |
-| Interquartile range | 0.528–0.574 |
-| Reaching 0.55 / 0.60 | 80/160 (50.0%) / 7/160 (4.38%) |
-| Reproducibility level 3 / borderline / level 2 | 36 / 1 / 123 |
-| Random-gene null (160 signatures, 2,000 draws, seed 20261207) | observed 0.55005 vs null 0.5305; median gain 0.0191; 50/160 nominal (31%) and 16/160 Benjamini–Hochberg adjusted (10%) |
-| Clinical increment (151 signatures, 437 pairs, 3 non-overlapping cohorts) | fixed +0.0463 (95% CI 0.0370–0.0514); re-estimated +0.0543; reverse +0.0144 |
-| PROBAST (provisional, combined) | 29 high / 131 unclear / 0 low; sensitivity 1 (Q4.5 PN alone) 153/7; sensitivity 2 (broad Q4.2) 133/27 |
+| Eligible reports / with coefficients / main analysis | 387 / 214 (55.3%) / **159** |
+| Eligible signature–cohort pairs | 583 |
+| Median C-index in independent cohorts | **0.5490** (95% CI 0.5405–0.5546) |
+| Interquartile range | 0.52765–0.57425 |
+| Reaching 0.55 / 0.60 | 79/159 (49.7%) / 8/159 (5.03%) |
+| Reproducibility level 3 / borderline / level 2 | 36 / 1 / 122 |
+| Random-gene null (159 signatures, 2,000 draws, seed 20261207) | 51/159 nominal (32%) and 16/159 Benjamini–Hochberg adjusted (10%); median gain 0.0193; median empirical p 0.177 |
+| Clinical increment (150 signatures, 434 pairs, 3 non-overlapping cohorts) | fixed +0.0466 (95% CI 0.0382–0.0517); re-estimated +0.0545; reverse +0.0146 |
+| PROBAST (primary mapping) | 29 high / 130 unclear / 0 low; sensitivity 1 152/7; sensitivity 2 132/27 |
+| Strict two-GEO vs three-cohort clinical sensitivity | 0.0095 vs 0.0444 (113 signatures; paired difference −0.0322) |
 
-An older analysis of 125 signatures (median 0.547) is superseded; earlier scripts and
-tables are retained for provenance but **do not reproduce the submitted results**.
+The 582-pair and 580-pair eligibility scenarios gave the same median (0.5490), 79
+signatures at 0.55 and eight at 0.60. The three-scenario paired TCGA difference was
+0.1010.
+
+### Changes from the 160-model release
+
+- PMID **34956177** was removed: its published score is ten ordered gene-pair indicators,
+  not nine continuous single-gene weights.
+- Nine **GSE62452** pairs were removed because candidate screening used **GSE28735** or
+  the overlapping **GSE183795** series.
+- **GSE57495** was restored for PMID **41073999**.
+- Recorded TCGA roles were updated for PMIDs 42184045 (development), 30710069 (validation)
+  and 42329507 (unrecorded).
+- Three gene counts (6, 16 and 4) were recovered from the implementation table.
+- Compared with the 160-model baseline, 13 pairs were removed and one pair was added
+  (595 − 13 + 1 = 583).
 
 ---
 
@@ -54,93 +73,100 @@ Access conditions: TCGA-PAAD data are available from GDC under the TCGA data use
 certification; E-MTAB-6134 is available from BioStudies/ArrayExpress; the GSE series are
 available from NCBI GEO under their respective data-use terms. Users must comply with
 the conditions of each source database when reusing the harmonised clinical table.
-GSE28735 and GSE183795 were excluded after checking GEO records; the primary analysis
-uses five cohorts and the clinical increment uses the three with pathological stage.
 Processed matrices belong in `01_data/processed/` (not distributed because of size).
 
 ---
 
 ## Repository layout
 
-```
+```text
 01_data/processed/   place downloaded matrices here (empty in this repository)
-02_scripts/          analysis scripts, R 4.2.2 and Python 3.11+
-03_figures/          final figures (manuscript numbering, Fig1–Fig8 + FigS14/FigS15)
-04_tables/           derived tables: SR_* (study level), PROBAST_*, S4/S5/S17 ...
+02_scripts/          current 159-model analysis scripts
+03_figures/          10 final TIFF figures (manuscript numbering, Fig1–Fig8 + FigS14/FigS15)
+04_tables/           derived tables and supplementary tables
+04_复跑依据/          portable precision/S10 reproduction package and public reproduction notes
 ```
 
-**Figures.** `03_figures/` holds the submitted versions of the ten figures (PDF + PNG).
-Scripts that regenerate them from `04_tables/`:
+### Tables
 
-| Figure | Script | Input |
-|---|---|---|
-| Fig1 | `02_scripts/fig1_redraw_20261221.py` | flow counts fixed in the manuscript (387 / 173) |
-| Fig2, Fig5, Fig7, FigS14 | `02_scripts/figs_redraw_20261216.py` | `S4_models.csv`, `S15_PROBAST.csv`, `S11_reporting.csv`, `S14.csv`, `SR_W5_unified_161_nooverlap.csv` |
-| Fig6 (PROBAST domains), FigS15 (signalling questions) | `02_scripts/fig6_s15_tiff_20261221.py` | `S15_PROBAST.csv` (final two-reviewer ratings) |
-| Fig3 | `02_scripts/fig3_roles_20261221.py --plot` | `S4_models.csv` (also prints the three bootstrap intervals) |
-| Fig4 | `02_scripts/fig4_redraw_20261218.py` | `SR_random_null_sig_161_B2000.csv` |
-| Fig8 | `02_scripts/fig8_cohort_correlation_20261216.py` | `Figure9_matrix_161x5.csv` (file name keeps the legacy Fig9 suffix) |
+`04_tables/` contains the supplementary tables S1, S3–S7, S9–S11b, S14–S17, `Guide.md`
+and the public `PRISMA_2020_checklist.csv`, plus the model-level tables:
 
-**Legacy scripts.** `s102_fig9_161.py`, `s103_stats_161.py`, `s105_fig6_nooverlap.py` and
-`s21_clin_harmonize.R` read earlier input tables and reproduce superseded results; do not
-use them to regenerate the submitted outputs. `s102_fig9_161.py` rebuilds the correlation
-matrix from old tables and must not be used for Fig8; use
-`fig8_cohort_correlation_20261216.py` instead.
+- `S4_models.csv` — authoritative 159-model / 583-pair eligibility table. The `use_`
+  fields are authoritative. The `primary_analysis` column is the unrounded median of
+  eligible cohort scores; `primary` is the historical four-decimal display value.
+- `S5_key_numbers.csv` — key numbers with denominators and sources.
+- `S10_permutations.csv` — 11 permutation tests (20,000 permutations each).
+- `S14.csv` — patient-level bootstrap intervals for the eight signatures at 0.60.
+- `S15_PROBAST.csv` — 20 signalling questions and domain ratings per model.
+- `S17_null_distribution.csv` — 2,000-draw random-gene null results per signature.
+- `SR_W5_unified_159_commoncase_20261222.csv` — 434 clinical model–cohort records with
+  common-case counts; patient-set hashes are not included in this public table.
+- `SR_clin_harmonized.csv` — the 671-row de-identified clinical table.
+- `SR_pairs_for_R_v161.csv` — original gene–coefficient source table (used only to
+  generate the 159-model whitelist-filtered `SR_pairs_for_R_v159_20261222.csv`; old
+  161-model results are not analysis inputs).
+- `SR_whitelist_159_20261222.csv`, `SR_pairs_for_R_v159_20261222.csv`,
+  `SR_main_decontam_159_20261222.csv`, `Cindex_by_cohort_159x5_20261222.csv` —
+  intermediate tables generated by `build_inputs_159_20261222.py`.
+- `Figure9_matrix_159x5_20261222.csv` and `Figure9_spearman_159_20261222.csv` —
+  Figure 8 inputs.
 
-Scripts are numbered in execution order. Earlier versions (`_v31`, `_v40`, ...) are
-retained so that the sequence of decisions is visible. Files with a `_161` suffix are
-the current analysis set (160 signatures after the final exclusions); files without it are legacy.
+### Figures
+
+`03_figures/` holds the ten final TIFF figures (RGB, LZW; Fig3 400 dpi, others 320 dpi):
+`Fig1_flow.tiff`, `Fig2_cohorts.tiff`, `Fig3_roles.tiff`, `Fig4_null.tiff`,
+`Fig5_clinical.tiff`, `Fig6_PROBAST.tiff`, `Fig7_reporting.tiff`,
+`Fig8_cohort_correlation.tiff`, `FigS14_intervals.tiff` and `FigS15_questions.tiff`.
+Figure scripts in `02_scripts/` write regenerated PNG/PDF files to `_figtmp_159/`;
+they do not overwrite the released TIFF files.
 
 ---
 
-## Reproducing the submitted numbers
+## Reproducing the results
 
-```bash
-# 1. Place processed matrices in 01_data/processed/ (see Data sources)
+The authoritative commands, dependency order, environment variables and frozen-input
+hashes are in `04_复跑依据/复跑命令.md`.
 
-# 2. Model-level inputs for the 160 signatures
-#    SR_pairs_for_R_v161.csv (gene–coefficient pairs),
-#    SR_whitelist_161.csv, SR_main_layered_v2_161.csv
+### Precision table and S10 (provided and verified in this release)
 
-# 3. Descriptive statistics / C-index summaries (Python)
-# NOTE: s103_stats_161.py is legacy; use 78_report scripts / frozen tables instead
-
-# 4. Random-gene null distribution: 2,000 draws, 10 workers (~12 min)
-#    Reads the eligible cohort list per signature from SR_main_decontam_161.csv;
-#    applies the same 80% gene-coverage rule to observed and random scores; keeps
-#    p values unrounded before Benjamini–Hochberg adjustment.
-NULL_B=2000 NW=10 SKIP_SENS=TRUE Rscript 02_scripts/reanalysis_null_sig_par_161.R
-
-# 5. Clinical increment, three non-overlapping cohorts with stage
-Rscript 02_scripts/s104_W5_unified_161_nooverlap.R
-
-# 6. Figures (run from the repository root)
-python 02_scripts/fig1_redraw_20261221.py
-python 02_scripts/figs_redraw_20261216.py
-python 02_scripts/fig3_roles_20261221.py --plot   # needs reportlab + Windows Arial for the PDF
-python 02_scripts/fig4_redraw_20261218.py
-python 02_scripts/fig8_cohort_correlation_20261216.py
+```powershell
+python -B 04_复跑依据/复现包/scripts/A_precision_unify_20261222.py --s4 04_复跑依据/复现包/inputs/S4_models_C1_frozen.csv --outdir _outputs/A_precision --only-precision-s10
 ```
 
-Following source review, we excluded 14 signature–cohort pairs across 12 signatures, comprising
-12 historically flagged pairs, one additional outcome-driven cut-off exclusion and one additional
-sample-overlap exclusion. This left 595 eligible signature–cohort pairs. One signature fell below
-the 0.55 threshold (39279964, 0.5503 to 0.5341) and the seven signatures reaching 0.60 were
-unchanged. Undetected sample overlap or development use may still affect the remaining estimates.
+`--only-precision-s10` generates `A_159行精度对照.csv`, `A_S10_permutations.csv`,
+`A_S10_counts.csv` and `A_运行记录.json`, and skips scenarios, strata, role-pair
+summaries and bootstrap. Missing analysis values raise an error; the script never
+falls back to the display column `primary`. The frozen input
+`04_复跑依据/复现包/inputs/S4_models_C1_frozen.csv` is the submission S4 before
+`primary_analysis` was appended; it is not the submission S4.
+
+### Other analyses
+
+The remaining scripts are in `02_scripts/` and require the processed expression
+matrices and survival table placed in `01_data/processed/` under the source data-use
+conditions. `02_scripts/S14_intervals_159_20261222.R` writes
+`04_tables/S14_159_20261222.csv`; `02_scripts/reanalysis_null_sig_par_159_det_20261222.R`
+writes `04_tables/SR_random_null_sig_159_det_B2000.csv` (the published
+`S17_null_distribution.csv` is the same result with `s4_id` appended);
+`02_scripts/s104b_W5_159_commoncase_20261222.R` writes the 434-row clinical table.
+Figure 3 must be run with `--plot` and reads only `04_tables/S4_models.csv`
+`primary_analysis`. Full commands are in `04_复跑依据/复跑命令.md`.
+
+The published precision/S10 outputs were verified in a clean directory with the
+frozen input; see the `04_复跑依据/复现包/` inputs and hashes in `复跑命令.md`.
+Historical 160-model scripts and tables are preserved by tag `v1.4` and are not part
+of the current execution chain.
 
 ---
 
 ## Environment
 
-- R 4.2.2: `survival`, `qs`, `parallel`
-- Python 3.11+: `numpy`, `matplotlib` (figures); `reportlab` (Fig3 PDF)
-
-Seeds are set explicitly. The parallel null-distribution script uses
-`clusterSetRNGStream` with seed 20261207, so results are reproducible for a fixed worker
-count. The sign-flip sensitivity analysis consumes the random stream differently and
-shifts the median gain by about 0.0005; both runs use the same recorded seed.
-
----
+- R 4.2.2: `survival`, `qs`, `parallel`, `digest`
+- Python 3.13.16: `numpy` (2.5.5), `matplotlib`; `reportlab` for the Figure 3 PDF
+- Seeds are set explicitly. The S17 null uses a deterministic per-signature seed derived
+  from base seed 20261207 and the signature ID; NW=9 and NW=4 give identical per-ID
+  results for all 159 signatures.
 
 ## Licence
 
@@ -149,3 +175,9 @@ Code: MIT (see `LICENSE`). Derived tables in `04_tables/`: CC-BY-4.0.
 ## Registration
 
 PROSPERO CRD420261602870 (v1.0, 3 December 2026; v1.1, 7 December 2026).
+
+## Citation
+
+Version v1.5 of the 159-signature audit. Zenodo DOI for all versions:
+https://doi.org/10.5281/zenodo.25478448. Release:
+https://github.com/2718609401-star/PDAC-signature-audit/releases/tag/v1.5.

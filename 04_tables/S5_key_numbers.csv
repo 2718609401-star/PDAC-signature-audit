@@ -1,26 +1,31 @@
-measure,value,unit_or_denominator,source
-Sources,3028 = 928 + 884 + 1216,entries before cross-source deduplication,"79 lines 41-52, S1; 928 = widened PubMed search (00_检索重跑报告)"
-Flow,"1298 unique, 477 prior, 821 new, 151 candidates",records,65 sections II-IV
-Update,62 + 21 + 17 recovered = 100,new records retained,65 lines 95-99 and 120-125
-Eligibility,"387 unique total, 214 with weights (55.3%), 173 other",reports,79 lines 32-33 and 60-63
-Eligibility for scoring,"214 - 50 = 164, minus 3 = 161, minus 1 (41080575 A1) = 160",reports,"full_table_C.csv, status field and 81 section 1"
-Primary,"0.5495 (95% CI 0.5405-0.5553), IQR 0.527825-0.574000","160 signatures, 595 eligible pairs",S4 after ten additional pair exclusions. Signature-level bootstrap using tabulated values.
-Thresholds,"80 at 0.55 (50.0%), 7 at 0.60 (4.38%)",160 signatures,"S4 primary, before rounding for display"
-Coverage,"153, 159, 156, 154, 159 available. 0, 152, 139, 145, 159 counted.",signatures per cohort in S3 order,"S3, S4"
-Paired comparison,"+0.1009 (0.0955-0.1050), 145 positive",153 paired signatures of all roles,S4 and Figure 3. Median of within-signature differences.
-Recorded roles,"142 development, 8 validation, 3 unused, 7 unspecified",160 signatures,"78 section II, S4 includes administrative proxies"
-Validation label,"+0.002, 5 positive",8 labelled signatures,"79 lines 94-96, S4 and B5"
-Year and size,"2015-2026, 40 in 2022, 96 small and 61 larger, 3 missing",160 signatures,S4 year and genes fields (2-5 vs 6+ genes)
-Level,"36 level 3 (22.5%), one borderline, 123 level 2",160 signatures,"78 sections I-II, S4"
-Level medians,"0.5395 and 0.5525, two and five at 0.60",36 level 3 and 123 level 2,S4 and revised S10. One borderline signature omitted.
+﻿measure,value,unit_or_denominator,source
+Sources,3028 = 928 + 884 + 1216,entries before cross-source deduplication,Supplementary Table S1 (search strings and date boundary); totals as recorded in the study flow (Figure 1)
+Flow,"1298 unique, 477 prior, 821 new, 151 candidates",records,"Supplementary Table S1; Methods, Search strategy and eligibility"
+Update,62 + 21 + 17 recovered = 100,new records retained,"Methods, Search strategy and eligibility; Results, Study selection and reporting completeness"
+Eligibility,"387 unique total, 214 with extractable scoring coefficients including ordered gene-pair indicators (55.3%), 173 other",reports,"Results, Study selection and reporting completeness; Supplementary Table S1"
+Eligibility for scoring,"214 - 50 = 164, minus 1 recurrence endpoint = 163, minus 2 withheld = 161, minus 1 (41080575) = 160, minus 1 (34956177, ordered gene-pair score) = 159",reports,"Supplementary Table S4 (id field); Results, Study selection and reporting completeness"
+Primary,"0.5490 (95% CI 0.5405-0.5546), IQR 0.527650-0.574250","159 signatures, 583 eligible pairs","Supplementary Table S4 (use_ fields and primary_analysis column); 5,000 signature-level bootstrap resamples"
+Thresholds,"79 at 0.55 (49.7%), 8 at 0.60 (5.03%)",159 signatures,"Supplementary Table S4 (primary_analysis, before rounding for display)"
+Scenario sensitivity,"582-pair and 580-pair sets: median 0.5490, 79 at 0.55, 8 at 0.60; paired median difference 0.1010",159 signatures; 152 paired,"Supplementary Table S4 (use_ fields and primary_analysis); Methods, Statistical analysis (alternative eligibility definitions)"
+Coverage,"152, 158, 155, 153, 158 available. 0, 151, 129, 145, 158 counted.",signatures per cohort in S3 order,"S3, S4"
+Paired comparison,"+0.1010 (0.0960-0.1050), 144 positive",152 paired signatures of all roles,Supplementary Table S4 (use_ fields and primary_analysis); Figure 3. Median of within-signature differences.
+Recorded roles,"142 development, 8 validation, 1 unused, 8 unspecified",159 signatures,Supplementary Table S4 (role field; administrative proxies included)
+Validation label,"+0.002, 5 positive",8 labelled signatures,Supplementary Table S4 (role field); Figure 3
+Year and size,"2015-2026, 40 in 2022, 97 small and 62 larger, 0 missing",159 signatures,S4 year and genes fields (2-5 vs 6+ genes)
+Level,"36 level 3 (22.6%), one borderline, 122 level 2",159 signatures,Supplementary Table S4 (level field)
+Level medians,"0.5395 and 0.5528, three and five at 0.60",36 level 3 and 122 level 2,S4 and revised S10. One borderline signature omitted.
 Identifier information,"3 present, 7 partial, 26 undetected, 0 complete dual criteria",36 level 3,S9. Identifier information does not certify a release
-Registered full reconstruction,0 confirmed,160 assessed hierarchically,"79 lines 67-70, S9 for those meeting the first criterion"
-Rank correlations,-0.01 to 0.21 vs TCGA and 0.079 to 0.548 among others,147 complete signatures,"S4, all five available scores irrespective of use_ flags. Figure 8."
-Random benchmark,50 nominal (31%) and 16 adjusted (10%); median empirical p 0.174; median delta 0.0191,160 signatures,"S17 and Figure 4. Re-run after the ten additional exclusions; 2,000 draws per signature; seed 20261207; BH applied to unrounded p values."
-Sign flips,25 adjusted in a separate historical analysis only,159 signatures in an earlier run,Historical analysis only; not directly comparable (earlier 159-signature set); not rerun after the final exclusions.
-PROBAST,"29 high, 131 unclear, 0 low | 160 models",160 provisional assessments,S6 and S15
-Reporting,11 items | 160 reports,120 earlier + 40 added,S11 and S11b
-Code review,1 A in 43 historical and 1 A in 57 complementary,two separately defined reviews,"79 lines 197-205, S16, S16b and S16c"
-Selected signatures,"7 models, 23 counted pairs",160 screened,S4 and S14
-Historical exclusion warnings,"Twelve historical exclusions, one additional outcome-driven cut-off exclusion and one additional sample-overlap exclusion were implemented, affecting 14 signature–cohort pairs across 12 signatures.",14 excluded pairs across 12 signatures in this review,S4 historical flags and corresponding final use_ fields
-Clinical increment,0.0463 (95% CI 0.0370-0.0514); 0.0543 re-estimated; 0.0144 reverse,"151 signatures / 437 pairs, 3 non-overlap cohorts","SR_W5_unified_161_nooverlap.csv, s104"
+Registered full reconstruction,0 confirmed,159 assessed hierarchically,Supplementary Table S9 (both field)
+Rank correlations,0.00 to 0.20 vs TCGA and 0.092 to 0.551 among others,146 complete signatures,"S4, all five available scores irrespective of use_ flags. Figure 8."
+Random benchmark,51 nominal (32%) and 16 adjusted (10%); median empirical p 0.177; median delta 0.0193,159 signatures,"S17 and Figure 4. Re-run after the 2026-12-22 exclusions; 2,000 draws per signature; base seed 20261207 with deterministic per-signature stream; BH applied to unrounded p values."
+Sign flips,25 adjusted in a separate historical analysis only,Historical analysis only; earlier pre-final 159-signature analysis; not rerun after the final exclusions.,Historical analysis only; not directly comparable; not rerun after the final exclusions.
+PROBAST,"29 high, 130 unclear, 0 low",159 models,S6 and S15
+PROBAST sensitivity 1,"152 high, 7 unclear, 0 low",159 models,S6 and S15; Q4.5=PN additionally triggers high risk.
+PROBAST sensitivity 2,"132 high, 27 unclear, 0 low",159 models,S6 and S15; earlier broad Q4.2 definition.
+Reporting,11 items,159 reports,119 earlier + 40 added | S11 and S11b
+Code review,1 A in 43 historical and 1 A in 57 complementary,two separately defined reviews,"Supplementary Tables S16, S16b and S16c"
+Selected signatures,"8 models, 26 counted pairs",159 screened,S4 and S14
+Exclusion record (cumulative),"41 non-TCGA signature–cohort pairs with a measured score were excluded from the primary analysis (use_ = N): 12 historically flagged pairs, one outcome-driven cut-off exclusion (PMID 43112334 x GSE57495), one sample-overlap exclusion (PMID 39430819 x GSE62452), nine GSE62452 exclusions for screening on GSE28735 or the overlapping GSE183795 series, three further pairs with a source-documented basis (PMIDs 32958051, 35150061, 35953822), three pairs carried forward with an unresolved baseline flag (PMIDs 30710069, 42329507 and GSE57495 for 35035831), and 12 pairs carried from the frozen main table without a recorded basis. One further signature (PMID 34956177) was excluded at model level for an incompatible ordered gene-pair score.",41 pairs across 36 signatures; 159 signatures retained,Supplementary Table S4 (use_ fields and basis column)
+Change in this revision,"13 pairs removed (nine GSE62452 pairs for screening on GSE28735 or GSE183795, plus four pairs for the removed signature PMID 34956177) and one pair restored (PMID 41073999 x GSE57495): 595 - 13 + 1 = 583.",net reduction of 12 pairs; 160 to 159 signatures,Supplementary Table S4; previous 160-model release archived at doi:10.5281/zenodo.25481011
+Clinical increment,0.0466 (95% CI 0.0382-0.0517); 0.0545 re-estimated; 0.0146 reverse,"150 signatures / 434 pairs, 3 non-overlap cohorts","Methods, Clinical incremental value; Results, Incremental value over clinical models (common complete-case set)"
+Strict clinical sensitivity,0.0095 vs 0.0444; paired median difference -0.0322 (95% CI -0.0373 to -0.0262),113 signatures with both GEO cohorts and TCGA-PAAD evaluable,"Methods, Clinical incremental value; Results, Incremental value over clinical models; 5,000 signature-level bootstrap resamples"
